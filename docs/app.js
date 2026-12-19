@@ -995,14 +995,39 @@
     var els = document.querySelectorAll('.reveal');
     if (!els.length) return;
 
+    var cleanedUp = false;
+    var fallbackTimer = 0;
+
+    function allRevealed() {
+      for (var i = 0; i < els.length; i++) {
+        if (!els[i].classList.contains('is-visible')) return false;
+      }
+      return true;
+    }
+
+    function cleanup() {
+      if (cleanedUp) return;
+      cleanedUp = true;
+      observer.disconnect();
+      if (fallbackTimer) {
+        clearTimeout(fallbackTimer);
+        fallbackTimer = 0;
+      }
+      window.removeEventListener('scroll', scheduleCheck);
+      window.removeEventListener('resize', scheduleCheck);
+      window.removeEventListener('orientationchange', scheduleCheck);
+      window.removeEventListener('load', scheduleCheck);
+    }
+
     function reveal(el) {
       if (el.classList.contains('is-visible')) return;
       el.classList.add('is-visible');
       observer.unobserve(el);
+      if (allRevealed()) cleanup();
     }
 
-    // threshold 0: los elementos más altos que el viewport (p. ej. #partidos en mobile)
-    // nunca alcanzan una proporción de intersección mayor que 0,05.
+    // threshold 0: los elementos más altos que el viewport nunca alcanzan
+    // una proporción de intersección mayor que 0,05.
     var observer = new IntersectionObserver(function (entries) {
       entries.forEach(function (entry) {
         if (entry.isIntersecting) reveal(entry.target);
@@ -1045,7 +1070,7 @@
     // únicamente lo que ya está en el viewport. Lo que está fuera sigue oculto
     // hasta scrollear (la animación se mantiene).
     scheduleCheck();
-    setTimeout(revealVisibleNow, 200);
+    fallbackTimer = setTimeout(revealVisibleNow, 200);
     window.addEventListener('scroll', scheduleCheck, { passive: true });
     window.addEventListener('resize', scheduleCheck);
     window.addEventListener('orientationchange', scheduleCheck);
