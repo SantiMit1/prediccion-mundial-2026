@@ -11,13 +11,13 @@ El pipeline se compone de cuatro pasos:
 3. **Modelo de goles**: un XGBoost con `MultiOutputRegressor` predice el par de tasas esperadas `[λ_home, λ_away]` a partir de las features anteriores.
 4. **Poisson y probabilidades**: en inferencia, los λ se convierten en una matriz de marcadores exactos con distribución de Poisson, de la cual se derivan las probabilidades de cada mercado.
 
-> **Aclaración sobre `results/`**: los resultados de este repositorio son una **evaluación retrospectiva (backtest)** del modelo sobre los partidos reales del Mundial 2026. No son una simulación del torneo. Cada predicción se compara contra el resultado que efectivamente ocurrió.
+> **Aclaración sobre `results/`**: las predicciones de cada partido se generaron **antes** de que el partido se jugara y después se compararon con el resultado real. No son un backtest retrospectivo ni una simulación del torneo.
 
 ---
 
 ## Resultados del Mundial 2026
 
-Backtest sobre 100 partidos reales del Mundial 2026. La accuracy 1X2 considera empate cuando `|Δλ| ≤ 0.25`.
+Evaluación pre-partido sobre 100 partidos reales del Mundial 2026. La accuracy 1X2 considera empate cuando `|Δλ| ≤ 0.25`.
 
 | Ronda | Período | Partidos | Aciertos 1X2 | MAE local | MAE visitante | MAE total |
 |---|---|---:|---:|---:|---:|---:|
@@ -37,6 +37,16 @@ Backtest sobre 100 partidos reales del Mundial 2026. La accuracy 1X2 considera e
 
 
 Cada subcarpeta de `results/` incluye su propio README con la matriz de confusión y la precisión por nivel de confianza.
+
+---
+
+## Demo
+
+El repositorio incluye un dashboard estático en `docs/` generado por `src/build_dashboard.py`. Es una visualización de las predicciones pre-partido, no una simulación del torneo.
+
+- **Regenerar**: `python src/build_dashboard.py`
+- **Verlo localmente**: `python -m http.server -d docs 8000` y abrir http://localhost:8000
+- **Publicado en GitHub Pages**: https://santimit1.github.io/prediccion-mundial-2026/
 
 ---
 

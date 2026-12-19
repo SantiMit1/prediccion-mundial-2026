@@ -1,0 +1,4584 @@
+{
+  "summary": {
+    "matches": 100,
+    "correct": 71,
+    "accuracy": 0.71,
+    "mae": {
+      "home": 0.9849899999999999,
+      "away": 0.9224,
+      "total": 1.51407
+    },
+    "distribution": {
+      "real": {
+        "1": 48,
+        "X": 24,
+        "2": 28
+      },
+      "predicted": {
+        "1": 54,
+        "X": 16,
+        "2": 30
+      }
+    }
+  },
+  "rounds": [
+    {
+      "id": "grupos",
+      "name": "Fase de grupos",
+      "short": "Grupos",
+      "period": {
+        "start": "2026-06-11",
+        "end": "2026-06-28"
+      },
+      "summary": {
+        "matches": 72,
+        "correct": 48,
+        "accuracy": 0.6666666666666666,
+        "mae": {
+          "home": 1.1163333333333334,
+          "away": 0.9376944444444444,
+          "total": 1.6192777777777776
+        }
+      },
+      "distribution": {
+        "real": {
+          "1": 33,
+          "X": 20,
+          "2": 19
+        },
+        "predicted": {
+          "1": 36,
+          "X": 13,
+          "2": 23
+        }
+      },
+      "confusion": {
+        "labels": [
+          "1",
+          "X",
+          "2"
+        ],
+        "matrix": [
+          [
+            24,
+            4,
+            5
+          ],
+          [
+            10,
+            8,
+            2
+          ],
+          [
+            2,
+            1,
+            16
+          ]
+        ]
+      },
+      "confidence": [
+        {
+          "range": "0%-49%",
+          "min": 0,
+          "max": 49,
+          "matches": 18,
+          "correct": 11,
+          "accuracy": 0.6111111111111112
+        },
+        {
+          "range": "50%-59%",
+          "min": 50,
+          "max": 59,
+          "matches": 17,
+          "correct": 11,
+          "accuracy": 0.6470588235294118
+        },
+        {
+          "range": "60%-69%",
+          "min": 60,
+          "max": 69,
+          "matches": 24,
+          "correct": 18,
+          "accuracy": 0.75
+        },
+        {
+          "range": "70%-79%",
+          "min": 70,
+          "max": 79,
+          "matches": 11,
+          "correct": 7,
+          "accuracy": 0.6363636363636364
+        },
+        {
+          "range": "80%-89%",
+          "min": 80,
+          "max": 89,
+          "matches": 2,
+          "correct": 1,
+          "accuracy": 0.5
+        }
+      ],
+      "matches": [
+        {
+          "id": "grupos-001",
+          "round": "grupos",
+          "round_name": "Fase de grupos",
+          "date": "2026-06-11",
+          "home_team": "Mexico",
+          "away_team": "South Africa",
+          "home_goals": 2,
+          "away_goals": 0,
+          "exp_home": 2.545,
+          "exp_away": 0.673,
+          "probs": {
+            "home": 77.9,
+            "draw": 14.4,
+            "away": 7.7
+          },
+          "actual": "1",
+          "predicted": "1",
+          "correct": true,
+          "pred_prob": 77.9
+        },
+        {
+          "id": "grupos-002",
+          "round": "grupos",
+          "round_name": "Fase de grupos",
+          "date": "2026-06-11",
+          "home_team": "South Korea",
+          "away_team": "Czech Republic",
+          "home_goals": 2,
+          "away_goals": 1,
+          "exp_home": 1.846,
+          "exp_away": 1.53,
+          "probs": {
+            "home": 45.3,
+            "draw": 22.5,
+            "away": 32.2
+          },
+          "actual": "1",
+          "predicted": "1",
+          "correct": true,
+          "pred_prob": 45.3
+        },
+        {
+          "id": "grupos-003",
+          "round": "grupos",
+          "round_name": "Fase de grupos",
+          "date": "2026-06-12",
+          "home_team": "United States",
+          "away_team": "Paraguay",
+          "home_goals": 4,
+          "away_goals": 1,
+          "exp_home": 1.629,
+          "exp_away": 1.517,
+          "probs": {
+            "home": 40.6,
+            "draw": 23.6,
+            "away": 35.8
+          },
+          "actual": "1",
+          "predicted": "X",
+          "correct": false,
+          "pred_prob": 23.6
+        },
+        {
+          "id": "grupos-004",
+          "round": "grupos",
+          "round_name": "Fase de grupos",
+          "date": "2026-06-12",
+          "home_team": "Canada",
+          "away_team": "Bosnia and Herzegovina",
+          "home_goals": 1,
+          "away_goals": 1,
+          "exp_home": 2.449,
+          "exp_away": 0.753,
+          "probs": {
+            "home": 74.7,
+            "draw": 15.8,
+            "away": 9.5
+          },
+          "actual": "X",
+          "predicted": "1",
+          "correct": false,
+          "pred_prob": 74.7
+        },
+        {
+          "id": "grupos-005",
+          "round": "grupos",
+          "round_name": "Fase de grupos",
+          "date": "2026-06-13",
+          "home_team": "Australia",
+          "away_team": "Turkey",
+          "home_goals": 2,
+          "away_goals": 0,
+          "exp_home": 1.454,
+          "exp_away": 1.865,
+          "probs": {
+            "home": 30.2,
+            "draw": 22.5,
+            "away": 47.4
+          },
+          "actual": "1",
+          "predicted": "2",
+          "correct": false,
+          "pred_prob": 47.4
+        },
+        {
+          "id": "grupos-006",
+          "round": "grupos",
+          "round_name": "Fase de grupos",
+          "date": "2026-06-13",
+          "home_team": "Brazil",
+          "away_team": "Morocco",
+          "home_goals": 1,
+          "away_goals": 1,
+          "exp_home": 1.849,
+          "exp_away": 1.676,
+          "probs": {
+            "home": 42.5,
+            "draw": 22.1,
+            "away": 35.4
+          },
+          "actual": "X",
+          "predicted": "X",
+          "correct": true,
+          "pred_prob": 22.1
+        },
+        {
+          "id": "grupos-007",
+          "round": "grupos",
+          "round_name": "Fase de grupos",
+          "date": "2026-06-13",
+          "home_team": "Haiti",
+          "away_team": "Scotland",
+          "home_goals": 0,
+          "away_goals": 1,
+          "exp_home": 1.304,
+          "exp_away": 1.937,
+          "probs": {
+            "home": 25.7,
+            "draw": 22.1,
+            "away": 52.2
+          },
+          "actual": "2",
+          "predicted": "2",
+          "correct": true,
+          "pred_prob": 52.2
+        },
+        {
+          "id": "grupos-008",
+          "round": "grupos",
+          "round_name": "Fase de grupos",
+          "date": "2026-06-13",
+          "home_team": "Qatar",
+          "away_team": "Switzerland",
+          "home_goals": 1,
+          "away_goals": 1,
+          "exp_home": 0.914,
+          "exp_away": 2.433,
+          "probs": {
+            "home": 12.3,
+            "draw": 16.9,
+            "away": 70.8
+          },
+          "actual": "X",
+          "predicted": "2",
+          "correct": false,
+          "pred_prob": 70.8
+        },
+        {
+          "id": "grupos-009",
+          "round": "grupos",
+          "round_name": "Fase de grupos",
+          "date": "2026-06-14",
+          "home_team": "Ivory Coast",
+          "away_team": "Ecuador",
+          "home_goals": 1,
+          "away_goals": 0,
+          "exp_home": 1.203,
+          "exp_away": 2.1,
+          "probs": {
+            "home": 21.3,
+            "draw": 20.8,
+            "away": 58.0
+          },
+          "actual": "1",
+          "predicted": "2",
+          "correct": false,
+          "pred_prob": 58.0
+        },
+        {
+          "id": "grupos-010",
+          "round": "grupos",
+          "round_name": "Fase de grupos",
+          "date": "2026-06-14",
+          "home_team": "Germany",
+          "away_team": "Curaçao",
+          "home_goals": 7,
+          "away_goals": 1,
+          "exp_home": 2.936,
+          "exp_away": 0.981,
+          "probs": {
+            "home": 77.0,
+            "draw": 13.4,
+            "away": 9.5
+          },
+          "actual": "1",
+          "predicted": "1",
+          "correct": true,
+          "pred_prob": 77.0
+        },
+        {
+          "id": "grupos-011",
+          "round": "grupos",
+          "round_name": "Fase de grupos",
+          "date": "2026-06-14",
+          "home_team": "Netherlands",
+          "away_team": "Japan",
+          "home_goals": 2,
+          "away_goals": 2,
+          "exp_home": 1.718,
+          "exp_away": 1.617,
+          "probs": {
+            "home": 40.7,
+            "draw": 22.9,
+            "away": 36.5
+          },
+          "actual": "X",
+          "predicted": "X",
+          "correct": true,
+          "pred_prob": 22.9
+        },
+        {
+          "id": "grupos-012",
+          "round": "grupos",
+          "round_name": "Fase de grupos",
+          "date": "2026-06-14",
+          "home_team": "Sweden",
+          "away_team": "Tunisia",
+          "home_goals": 5,
+          "away_goals": 1,
+          "exp_home": 1.864,
+          "exp_away": 1.522,
+          "probs": {
+            "home": 45.9,
+            "draw": 22.4,
+            "away": 31.7
+          },
+          "actual": "1",
+          "predicted": "1",
+          "correct": true,
+          "pred_prob": 45.9
+        },
+        {
+          "id": "grupos-013",
+          "round": "grupos",
+          "round_name": "Fase de grupos",
+          "date": "2026-06-15",
+          "home_team": "Belgium",
+          "away_team": "Egypt",
+          "home_goals": 1,
+          "away_goals": 1,
+          "exp_home": 2.107,
+          "exp_away": 1.301,
+          "probs": {
+            "home": 55.9,
+            "draw": 20.9,
+            "away": 23.2
+          },
+          "actual": "X",
+          "predicted": "1",
+          "correct": false,
+          "pred_prob": 55.9
+        },
+        {
+          "id": "grupos-014",
+          "round": "grupos",
+          "round_name": "Fase de grupos",
+          "date": "2026-06-15",
+          "home_team": "Spain",
+          "away_team": "Cape Verde",
+          "home_goals": 0,
+          "away_goals": 0,
+          "exp_home": 2.716,
+          "exp_away": 0.963,
+          "probs": {
+            "home": 74.2,
+            "draw": 14.9,
+            "away": 10.8
+          },
+          "actual": "X",
+          "predicted": "1",
+          "correct": false,
+          "pred_prob": 74.2
+        },
+        {
+          "id": "grupos-015",
+          "round": "grupos",
+          "round_name": "Fase de grupos",
+          "date": "2026-06-15",
+          "home_team": "Saudi Arabia",
+          "away_team": "Uruguay",
+          "home_goals": 1,
+          "away_goals": 1,
+          "exp_home": 1.143,
+          "exp_away": 2.24,
+          "probs": {
+            "home": 18.4,
+            "draw": 19.5,
+            "away": 62.1
+          },
+          "actual": "X",
+          "predicted": "2",
+          "correct": false,
+          "pred_prob": 62.1
+        },
+        {
+          "id": "grupos-016",
+          "round": "grupos",
+          "round_name": "Fase de grupos",
+          "date": "2026-06-15",
+          "home_team": "Iran",
+          "away_team": "New Zealand",
+          "home_goals": 2,
+          "away_goals": 2,
+          "exp_home": 2.181,
+          "exp_away": 1.128,
+          "probs": {
+            "home": 61.3,
+            "draw": 19.9,
+            "away": 18.7
+          },
+          "actual": "X",
+          "predicted": "1",
+          "correct": false,
+          "pred_prob": 61.3
+        },
+        {
+          "id": "grupos-017",
+          "round": "grupos",
+          "round_name": "Fase de grupos",
+          "date": "2026-06-16",
+          "home_team": "Iraq",
+          "away_team": "Norway",
+          "home_goals": 1,
+          "away_goals": 4,
+          "exp_home": 1.23,
+          "exp_away": 1.98,
+          "probs": {
+            "home": 23.5,
+            "draw": 21.7,
+            "away": 54.8
+          },
+          "actual": "2",
+          "predicted": "2",
+          "correct": true,
+          "pred_prob": 54.8
+        },
+        {
+          "id": "grupos-018",
+          "round": "grupos",
+          "round_name": "Fase de grupos",
+          "date": "2026-06-16",
+          "home_team": "Argentina",
+          "away_team": "Algeria",
+          "home_goals": 3,
+          "away_goals": 0,
+          "exp_home": 2.27,
+          "exp_away": 1.116,
+          "probs": {
+            "home": 63.3,
+            "draw": 19.2,
+            "away": 17.5
+          },
+          "actual": "1",
+          "predicted": "1",
+          "correct": true,
+          "pred_prob": 63.3
+        },
+        {
+          "id": "grupos-019",
+          "round": "grupos",
+          "round_name": "Fase de grupos",
+          "date": "2026-06-16",
+          "home_team": "France",
+          "away_team": "Senegal",
+          "home_goals": 3,
+          "away_goals": 1,
+          "exp_home": 2.125,
+          "exp_away": 1.327,
+          "probs": {
+            "home": 55.7,
+            "draw": 20.8,
+            "away": 23.5
+          },
+          "actual": "1",
+          "predicted": "1",
+          "correct": true,
+          "pred_prob": 55.7
+        },
+        {
+          "id": "grupos-020",
+          "round": "grupos",
+          "round_name": "Fase de grupos",
+          "date": "2026-06-17",
+          "home_team": "Uzbekistan",
+          "away_team": "Colombia",
+          "home_goals": 1,
+          "away_goals": 3,
+          "exp_home": 1.215,
+          "exp_away": 2.22,
+          "probs": {
+            "home": 20.0,
+            "draw": 19.9,
+            "away": 60.1
+          },
+          "actual": "2",
+          "predicted": "2",
+          "correct": true,
+          "pred_prob": 60.1
+        },
+        {
+          "id": "grupos-021",
+          "round": "grupos",
+          "round_name": "Fase de grupos",
+          "date": "2026-06-17",
+          "home_team": "Austria",
+          "away_team": "Jordan",
+          "home_goals": 3,
+          "away_goals": 1,
+          "exp_home": 2.447,
+          "exp_away": 1.34,
+          "probs": {
+            "home": 61.8,
+            "draw": 18.5,
+            "away": 19.7
+          },
+          "actual": "1",
+          "predicted": "1",
+          "correct": true,
+          "pred_prob": 61.8
+        },
+        {
+          "id": "grupos-022",
+          "round": "grupos",
+          "round_name": "Fase de grupos",
+          "date": "2026-06-17",
+          "home_team": "England",
+          "away_team": "Croatia",
+          "home_goals": 4,
+          "away_goals": 2,
+          "exp_home": 1.975,
+          "exp_away": 1.48,
+          "probs": {
+            "home": 49.2,
+            "draw": 21.8,
+            "away": 29.0
+          },
+          "actual": "1",
+          "predicted": "1",
+          "correct": true,
+          "pred_prob": 49.2
+        },
+        {
+          "id": "grupos-023",
+          "round": "grupos",
+          "round_name": "Fase de grupos",
+          "date": "2026-06-17",
+          "home_team": "Ghana",
+          "away_team": "Panama",
+          "home_goals": 1,
+          "away_goals": 0,
+          "exp_home": 1.215,
+          "exp_away": 2.426,
+          "probs": {
+            "home": 17.7,
+            "draw": 18.3,
+            "away": 64.0
+          },
+          "actual": "1",
+          "predicted": "2",
+          "correct": false,
+          "pred_prob": 64.0
+        },
+        {
+          "id": "grupos-024",
+          "round": "grupos",
+          "round_name": "Fase de grupos",
+          "date": "2026-06-17",
+          "home_team": "Portugal",
+          "away_team": "DR Congo",
+          "home_goals": 1,
+          "away_goals": 1,
+          "exp_home": 2.297,
+          "exp_away": 0.976,
+          "probs": {
+            "home": 67.0,
+            "draw": 18.4,
+            "away": 14.6
+          },
+          "actual": "X",
+          "predicted": "1",
+          "correct": false,
+          "pred_prob": 67.0
+        },
+        {
+          "id": "grupos-025",
+          "round": "grupos",
+          "round_name": "Fase de grupos",
+          "date": "2026-06-18",
+          "home_team": "Czech Republic",
+          "away_team": "South Africa",
+          "home_goals": 1,
+          "away_goals": 1,
+          "exp_home": 1.892,
+          "exp_away": 1.363,
+          "probs": {
+            "home": 49.9,
+            "draw": 22.4,
+            "away": 27.7
+          },
+          "actual": "X",
+          "predicted": "1",
+          "correct": false,
+          "pred_prob": 49.9
+        },
+        {
+          "id": "grupos-026",
+          "round": "grupos",
+          "round_name": "Fase de grupos",
+          "date": "2026-06-18",
+          "home_team": "Switzerland",
+          "away_team": "Bosnia and Herzegovina",
+          "home_goals": 4,
+          "away_goals": 1,
+          "exp_home": 2.129,
+          "exp_away": 1.058,
+          "probs": {
+            "home": 61.9,
+            "draw": 20.2,
+            "away": 17.9
+          },
+          "actual": "1",
+          "predicted": "1",
+          "correct": true,
+          "pred_prob": 61.9
+        },
+        {
+          "id": "grupos-027",
+          "round": "grupos",
+          "round_name": "Fase de grupos",
+          "date": "2026-06-18",
+          "home_team": "Mexico",
+          "away_team": "South Korea",
+          "home_goals": 1,
+          "away_goals": 0,
+          "exp_home": 2.182,
+          "exp_away": 1.084,
+          "probs": {
+            "home": 62.3,
+            "draw": 19.8,
+            "away": 17.9
+          },
+          "actual": "1",
+          "predicted": "1",
+          "correct": true,
+          "pred_prob": 62.3
+        },
+        {
+          "id": "grupos-028",
+          "round": "grupos",
+          "round_name": "Fase de grupos",
+          "date": "2026-06-18",
+          "home_team": "Canada",
+          "away_team": "Qatar",
+          "home_goals": 6,
+          "away_goals": 0,
+          "exp_home": 2.536,
+          "exp_away": 0.713,
+          "probs": {
+            "home": 76.9,
+            "draw": 14.8,
+            "away": 8.3
+          },
+          "actual": "1",
+          "predicted": "1",
+          "correct": true,
+          "pred_prob": 76.9
+        },
+        {
+          "id": "grupos-029",
+          "round": "grupos",
+          "round_name": "Fase de grupos",
+          "date": "2026-06-19",
+          "home_team": "United States",
+          "away_team": "Australia",
+          "home_goals": 2,
+          "away_goals": 0,
+          "exp_home": 1.691,
+          "exp_away": 1.519,
+          "probs": {
+            "home": 42.0,
+            "draw": 23.3,
+            "away": 34.7
+          },
+          "actual": "1",
+          "predicted": "X",
+          "correct": false,
+          "pred_prob": 23.3
+        },
+        {
+          "id": "grupos-030",
+          "round": "grupos",
+          "round_name": "Fase de grupos",
+          "date": "2026-06-19",
+          "home_team": "Scotland",
+          "away_team": "Morocco",
+          "home_goals": 0,
+          "away_goals": 1,
+          "exp_home": 1.29,
+          "exp_away": 1.941,
+          "probs": {
+            "home": 25.3,
+            "draw": 22.1,
+            "away": 52.6
+          },
+          "actual": "2",
+          "predicted": "2",
+          "correct": true,
+          "pred_prob": 52.6
+        },
+        {
+          "id": "grupos-031",
+          "round": "grupos",
+          "round_name": "Fase de grupos",
+          "date": "2026-06-20",
+          "home_team": "Brazil",
+          "away_team": "Haiti",
+          "home_goals": 3,
+          "away_goals": 0,
+          "exp_home": 2.344,
+          "exp_away": 1.027,
+          "probs": {
+            "home": 66.7,
+            "draw": 18.2,
+            "away": 15.1
+          },
+          "actual": "1",
+          "predicted": "1",
+          "correct": true,
+          "pred_prob": 66.7
+        },
+        {
+          "id": "grupos-032",
+          "round": "grupos",
+          "round_name": "Fase de grupos",
+          "date": "2026-06-20",
+          "home_team": "Ecuador",
+          "away_team": "Curaçao",
+          "home_goals": 0,
+          "away_goals": 0,
+          "exp_home": 3.231,
+          "exp_away": 0.95,
+          "probs": {
+            "home": 81.2,
+            "draw": 11.3,
+            "away": 7.5
+          },
+          "actual": "X",
+          "predicted": "1",
+          "correct": false,
+          "pred_prob": 81.2
+        },
+        {
+          "id": "grupos-033",
+          "round": "grupos",
+          "round_name": "Fase de grupos",
+          "date": "2026-06-20",
+          "home_team": "Netherlands",
+          "away_team": "Sweden",
+          "home_goals": 5,
+          "away_goals": 1,
+          "exp_home": 2.173,
+          "exp_away": 1.351,
+          "probs": {
+            "home": 56.2,
+            "draw": 20.5,
+            "away": 23.4
+          },
+          "actual": "1",
+          "predicted": "1",
+          "correct": true,
+          "pred_prob": 56.2
+        },
+        {
+          "id": "grupos-034",
+          "round": "grupos",
+          "round_name": "Fase de grupos",
+          "date": "2026-06-20",
+          "home_team": "Germany",
+          "away_team": "Ivory Coast",
+          "home_goals": 2,
+          "away_goals": 1,
+          "exp_home": 2.192,
+          "exp_away": 1.41,
+          "probs": {
+            "home": 55.3,
+            "draw": 20.4,
+            "away": 24.3
+          },
+          "actual": "1",
+          "predicted": "1",
+          "correct": true,
+          "pred_prob": 55.3
+        },
+        {
+          "id": "grupos-035",
+          "round": "grupos",
+          "round_name": "Fase de grupos",
+          "date": "2026-06-20",
+          "home_team": "Turkey",
+          "away_team": "Paraguay",
+          "home_goals": 0,
+          "away_goals": 1,
+          "exp_home": 1.791,
+          "exp_away": 1.583,
+          "probs": {
+            "home": 43.0,
+            "draw": 22.6,
+            "away": 34.4
+          },
+          "actual": "2",
+          "predicted": "X",
+          "correct": false,
+          "pred_prob": 22.6
+        },
+        {
+          "id": "grupos-036",
+          "round": "grupos",
+          "round_name": "Fase de grupos",
+          "date": "2026-06-21",
+          "home_team": "Belgium",
+          "away_team": "Iran",
+          "home_goals": 0,
+          "away_goals": 0,
+          "exp_home": 1.871,
+          "exp_away": 1.634,
+          "probs": {
+            "home": 43.8,
+            "draw": 22.1,
+            "away": 34.1
+          },
+          "actual": "X",
+          "predicted": "X",
+          "correct": true,
+          "pred_prob": 22.1
+        },
+        {
+          "id": "grupos-037",
+          "round": "grupos",
+          "round_name": "Fase de grupos",
+          "date": "2026-06-21",
+          "home_team": "Uruguay",
+          "away_team": "Cape Verde",
+          "home_goals": 2,
+          "away_goals": 2,
+          "exp_home": 2.18,
+          "exp_away": 1.242,
+          "probs": {
+            "home": 58.7,
+            "draw": 20.2,
+            "away": 21.0
+          },
+          "actual": "X",
+          "predicted": "1",
+          "correct": false,
+          "pred_prob": 58.7
+        },
+        {
+          "id": "grupos-038",
+          "round": "grupos",
+          "round_name": "Fase de grupos",
+          "date": "2026-06-21",
+          "home_team": "New Zealand",
+          "away_team": "Egypt",
+          "home_goals": 1,
+          "away_goals": 3,
+          "exp_home": 1.306,
+          "exp_away": 1.963,
+          "probs": {
+            "home": 25.4,
+            "draw": 21.9,
+            "away": 52.7
+          },
+          "actual": "2",
+          "predicted": "2",
+          "correct": true,
+          "pred_prob": 52.7
+        },
+        {
+          "id": "grupos-039",
+          "round": "grupos",
+          "round_name": "Fase de grupos",
+          "date": "2026-06-21",
+          "home_team": "Tunisia",
+          "away_team": "Japan",
+          "home_goals": 0,
+          "away_goals": 4,
+          "exp_home": 0.919,
+          "exp_away": 2.35,
+          "probs": {
+            "home": 13.1,
+            "draw": 17.7,
+            "away": 69.3
+          },
+          "actual": "2",
+          "predicted": "2",
+          "correct": true,
+          "pred_prob": 69.3
+        },
+        {
+          "id": "grupos-040",
+          "round": "grupos",
+          "round_name": "Fase de grupos",
+          "date": "2026-06-21",
+          "home_team": "Spain",
+          "away_team": "Saudi Arabia",
+          "home_goals": 4,
+          "away_goals": 0,
+          "exp_home": 2.427,
+          "exp_away": 0.964,
+          "probs": {
+            "home": 69.6,
+            "draw": 17.2,
+            "away": 13.2
+          },
+          "actual": "1",
+          "predicted": "1",
+          "correct": true,
+          "pred_prob": 69.6
+        },
+        {
+          "id": "grupos-041",
+          "round": "grupos",
+          "round_name": "Fase de grupos",
+          "date": "2026-06-22",
+          "home_team": "Norway",
+          "away_team": "Senegal",
+          "home_goals": 3,
+          "away_goals": 2,
+          "exp_home": 1.8,
+          "exp_away": 1.57,
+          "probs": {
+            "home": 43.5,
+            "draw": 22.6,
+            "away": 33.9
+          },
+          "actual": "1",
+          "predicted": "X",
+          "correct": false,
+          "pred_prob": 22.6
+        },
+        {
+          "id": "grupos-042",
+          "round": "grupos",
+          "round_name": "Fase de grupos",
+          "date": "2026-06-22",
+          "home_team": "Argentina",
+          "away_team": "Austria",
+          "home_goals": 2,
+          "away_goals": 0,
+          "exp_home": 2.218,
+          "exp_away": 1.114,
+          "probs": {
+            "home": 62.3,
+            "draw": 19.6,
+            "away": 18.0
+          },
+          "actual": "1",
+          "predicted": "1",
+          "correct": true,
+          "pred_prob": 62.3
+        },
+        {
+          "id": "grupos-043",
+          "round": "grupos",
+          "round_name": "Fase de grupos",
+          "date": "2026-06-22",
+          "home_team": "France",
+          "away_team": "Iraq",
+          "home_goals": 3,
+          "away_goals": 0,
+          "exp_home": 2.469,
+          "exp_away": 0.978,
+          "probs": {
+            "home": 70.0,
+            "draw": 17.0,
+            "away": 13.0
+          },
+          "actual": "1",
+          "predicted": "1",
+          "correct": true,
+          "pred_prob": 70.0
+        },
+        {
+          "id": "grupos-044",
+          "round": "grupos",
+          "round_name": "Fase de grupos",
+          "date": "2026-06-23",
+          "home_team": "England",
+          "away_team": "Ghana",
+          "home_goals": 0,
+          "away_goals": 0,
+          "exp_home": 2.571,
+          "exp_away": 0.898,
+          "probs": {
+            "home": 73.4,
+            "draw": 15.7,
+            "away": 10.9
+          },
+          "actual": "X",
+          "predicted": "1",
+          "correct": false,
+          "pred_prob": 73.4
+        },
+        {
+          "id": "grupos-045",
+          "round": "grupos",
+          "round_name": "Fase de grupos",
+          "date": "2026-06-23",
+          "home_team": "Colombia",
+          "away_team": "DR Congo",
+          "home_goals": 1,
+          "away_goals": 0,
+          "exp_home": 2.171,
+          "exp_away": 1.098,
+          "probs": {
+            "home": 61.8,
+            "draw": 19.9,
+            "away": 18.3
+          },
+          "actual": "1",
+          "predicted": "1",
+          "correct": true,
+          "pred_prob": 61.8
+        },
+        {
+          "id": "grupos-046",
+          "round": "grupos",
+          "round_name": "Fase de grupos",
+          "date": "2026-06-23",
+          "home_team": "Portugal",
+          "away_team": "Uzbekistan",
+          "home_goals": 5,
+          "away_goals": 0,
+          "exp_home": 2.224,
+          "exp_away": 1.128,
+          "probs": {
+            "home": 62.2,
+            "draw": 19.6,
+            "away": 18.2
+          },
+          "actual": "1",
+          "predicted": "1",
+          "correct": true,
+          "pred_prob": 62.2
+        },
+        {
+          "id": "grupos-047",
+          "round": "grupos",
+          "round_name": "Fase de grupos",
+          "date": "2026-06-23",
+          "home_team": "Jordan",
+          "away_team": "Algeria",
+          "home_goals": 1,
+          "away_goals": 2,
+          "exp_home": 1.239,
+          "exp_away": 2.672,
+          "probs": {
+            "home": 15.5,
+            "draw": 16.6,
+            "away": 67.8
+          },
+          "actual": "2",
+          "predicted": "2",
+          "correct": true,
+          "pred_prob": 67.8
+        },
+        {
+          "id": "grupos-048",
+          "round": "grupos",
+          "round_name": "Fase de grupos",
+          "date": "2026-06-23",
+          "home_team": "Panama",
+          "away_team": "Croatia",
+          "home_goals": 0,
+          "away_goals": 1,
+          "exp_home": 1.508,
+          "exp_away": 2.081,
+          "probs": {
+            "home": 27.9,
+            "draw": 21.1,
+            "away": 50.9
+          },
+          "actual": "2",
+          "predicted": "2",
+          "correct": true,
+          "pred_prob": 50.9
+        },
+        {
+          "id": "grupos-049",
+          "round": "grupos",
+          "round_name": "Fase de grupos",
+          "date": "2026-06-24",
+          "home_team": "Bosnia and Herzegovina",
+          "away_team": "Qatar",
+          "home_goals": 3,
+          "away_goals": 1,
+          "exp_home": 2.129,
+          "exp_away": 1.557,
+          "probs": {
+            "home": 50.9,
+            "draw": 20.8,
+            "away": 28.3
+          },
+          "actual": "1",
+          "predicted": "1",
+          "correct": true,
+          "pred_prob": 50.9
+        },
+        {
+          "id": "grupos-050",
+          "round": "grupos",
+          "round_name": "Fase de grupos",
+          "date": "2026-06-24",
+          "home_team": "Scotland",
+          "away_team": "Brazil",
+          "home_goals": 0,
+          "away_goals": 3,
+          "exp_home": 1.147,
+          "exp_away": 2.3,
+          "probs": {
+            "home": 17.8,
+            "draw": 19.0,
+            "away": 63.2
+          },
+          "actual": "2",
+          "predicted": "2",
+          "correct": true,
+          "pred_prob": 63.2
+        },
+        {
+          "id": "grupos-051",
+          "round": "grupos",
+          "round_name": "Fase de grupos",
+          "date": "2026-06-24",
+          "home_team": "South Africa",
+          "away_team": "South Korea",
+          "home_goals": 1,
+          "away_goals": 0,
+          "exp_home": 1.051,
+          "exp_away": 2.152,
+          "probs": {
+            "home": 17.5,
+            "draw": 20.0,
+            "away": 62.5
+          },
+          "actual": "1",
+          "predicted": "2",
+          "correct": false,
+          "pred_prob": 62.5
+        },
+        {
+          "id": "grupos-052",
+          "round": "grupos",
+          "round_name": "Fase de grupos",
+          "date": "2026-06-24",
+          "home_team": "Canada",
+          "away_team": "Switzerland",
+          "home_goals": 1,
+          "away_goals": 2,
+          "exp_home": 1.85,
+          "exp_away": 1.254,
+          "probs": {
+            "home": 51.4,
+            "draw": 22.7,
+            "away": 25.9
+          },
+          "actual": "2",
+          "predicted": "1",
+          "correct": false,
+          "pred_prob": 51.4
+        },
+        {
+          "id": "grupos-053",
+          "round": "grupos",
+          "round_name": "Fase de grupos",
+          "date": "2026-06-24",
+          "home_team": "Morocco",
+          "away_team": "Haiti",
+          "home_goals": 4,
+          "away_goals": 2,
+          "exp_home": 2.355,
+          "exp_away": 0.943,
+          "probs": {
+            "home": 68.8,
+            "draw": 17.8,
+            "away": 13.4
+          },
+          "actual": "1",
+          "predicted": "1",
+          "correct": true,
+          "pred_prob": 68.8
+        },
+        {
+          "id": "grupos-054",
+          "round": "grupos",
+          "round_name": "Fase de grupos",
+          "date": "2026-06-24",
+          "home_team": "Mexico",
+          "away_team": "Czech Republic",
+          "home_goals": 3,
+          "away_goals": 0,
+          "exp_home": 2.525,
+          "exp_away": 0.829,
+          "probs": {
+            "home": 74.2,
+            "draw": 15.7,
+            "away": 10.2
+          },
+          "actual": "1",
+          "predicted": "1",
+          "correct": true,
+          "pred_prob": 74.2
+        },
+        {
+          "id": "grupos-055",
+          "round": "grupos",
+          "round_name": "Fase de grupos",
+          "date": "2026-06-25",
+          "home_team": "Paraguay",
+          "away_team": "Australia",
+          "home_goals": 0,
+          "away_goals": 0,
+          "exp_home": 1.76,
+          "exp_away": 1.629,
+          "probs": {
+            "home": 41.4,
+            "draw": 22.6,
+            "away": 35.9
+          },
+          "actual": "X",
+          "predicted": "X",
+          "correct": true,
+          "pred_prob": 22.6
+        },
+        {
+          "id": "grupos-056",
+          "round": "grupos",
+          "round_name": "Fase de grupos",
+          "date": "2026-06-25",
+          "home_team": "Ecuador",
+          "away_team": "Germany",
+          "home_goals": 2,
+          "away_goals": 1,
+          "exp_home": 1.385,
+          "exp_away": 1.949,
+          "probs": {
+            "home": 27.3,
+            "draw": 22.0,
+            "away": 50.7
+          },
+          "actual": "1",
+          "predicted": "2",
+          "correct": false,
+          "pred_prob": 50.7
+        },
+        {
+          "id": "grupos-057",
+          "round": "grupos",
+          "round_name": "Fase de grupos",
+          "date": "2026-06-25",
+          "home_team": "Japan",
+          "away_team": "Sweden",
+          "home_goals": 1,
+          "away_goals": 1,
+          "exp_home": 2.517,
+          "exp_away": 1.21,
+          "probs": {
+            "home": 65.8,
+            "draw": 17.6,
+            "away": 16.6
+          },
+          "actual": "X",
+          "predicted": "1",
+          "correct": false,
+          "pred_prob": 65.8
+        },
+        {
+          "id": "grupos-058",
+          "round": "grupos",
+          "round_name": "Fase de grupos",
+          "date": "2026-06-25",
+          "home_team": "Tunisia",
+          "away_team": "Netherlands",
+          "home_goals": 1,
+          "away_goals": 3,
+          "exp_home": 0.888,
+          "exp_away": 2.958,
+          "probs": {
+            "home": 8.2,
+            "draw": 12.7,
+            "away": 79.1
+          },
+          "actual": "2",
+          "predicted": "2",
+          "correct": true,
+          "pred_prob": 79.1
+        },
+        {
+          "id": "grupos-059",
+          "round": "grupos",
+          "round_name": "Fase de grupos",
+          "date": "2026-06-25",
+          "home_team": "Curaçao",
+          "away_team": "Ivory Coast",
+          "home_goals": 0,
+          "away_goals": 2,
+          "exp_home": 1.045,
+          "exp_away": 2.581,
+          "probs": {
+            "home": 13.2,
+            "draw": 16.4,
+            "away": 70.4
+          },
+          "actual": "2",
+          "predicted": "2",
+          "correct": true,
+          "pred_prob": 70.4
+        },
+        {
+          "id": "grupos-060",
+          "round": "grupos",
+          "round_name": "Fase de grupos",
+          "date": "2026-06-25",
+          "home_team": "United States",
+          "away_team": "Turkey",
+          "home_goals": 2,
+          "away_goals": 3,
+          "exp_home": 1.942,
+          "exp_away": 1.214,
+          "probs": {
+            "home": 54.3,
+            "draw": 22.0,
+            "away": 23.6
+          },
+          "actual": "2",
+          "predicted": "1",
+          "correct": false,
+          "pred_prob": 54.3
+        },
+        {
+          "id": "grupos-061",
+          "round": "grupos",
+          "round_name": "Fase de grupos",
+          "date": "2026-06-26",
+          "home_team": "Iraq",
+          "away_team": "Senegal",
+          "home_goals": 0,
+          "away_goals": 5,
+          "exp_home": 1.292,
+          "exp_away": 2.081,
+          "probs": {
+            "home": 23.4,
+            "draw": 21.0,
+            "away": 55.6
+          },
+          "actual": "2",
+          "predicted": "2",
+          "correct": true,
+          "pred_prob": 55.6
+        },
+        {
+          "id": "grupos-062",
+          "round": "grupos",
+          "round_name": "Fase de grupos",
+          "date": "2026-06-26",
+          "home_team": "Cape Verde",
+          "away_team": "Saudi Arabia",
+          "home_goals": 0,
+          "away_goals": 0,
+          "exp_home": 1.655,
+          "exp_away": 1.611,
+          "probs": {
+            "home": 39.4,
+            "draw": 23.2,
+            "away": 37.5
+          },
+          "actual": "X",
+          "predicted": "X",
+          "correct": true,
+          "pred_prob": 23.2
+        },
+        {
+          "id": "grupos-063",
+          "round": "grupos",
+          "round_name": "Fase de grupos",
+          "date": "2026-06-26",
+          "home_team": "Uruguay",
+          "away_team": "Spain",
+          "home_goals": 0,
+          "away_goals": 1,
+          "exp_home": 1.088,
+          "exp_away": 2.296,
+          "probs": {
+            "home": 16.7,
+            "draw": 18.9,
+            "away": 64.4
+          },
+          "actual": "2",
+          "predicted": "2",
+          "correct": true,
+          "pred_prob": 64.4
+        },
+        {
+          "id": "grupos-064",
+          "round": "grupos",
+          "round_name": "Fase de grupos",
+          "date": "2026-06-26",
+          "home_team": "France",
+          "away_team": "Norway",
+          "home_goals": 4,
+          "away_goals": 1,
+          "exp_home": 2.088,
+          "exp_away": 1.29,
+          "probs": {
+            "home": 55.8,
+            "draw": 21.0,
+            "away": 23.3
+          },
+          "actual": "1",
+          "predicted": "1",
+          "correct": true,
+          "pred_prob": 55.8
+        },
+        {
+          "id": "grupos-065",
+          "round": "grupos",
+          "round_name": "Fase de grupos",
+          "date": "2026-06-27",
+          "home_team": "Colombia",
+          "away_team": "Portugal",
+          "home_goals": 0,
+          "away_goals": 0,
+          "exp_home": 1.712,
+          "exp_away": 1.66,
+          "probs": {
+            "home": 39.7,
+            "draw": 22.7,
+            "away": 37.5
+          },
+          "actual": "X",
+          "predicted": "X",
+          "correct": true,
+          "pred_prob": 22.7
+        },
+        {
+          "id": "grupos-066",
+          "round": "grupos",
+          "round_name": "Fase de grupos",
+          "date": "2026-06-27",
+          "home_team": "Egypt",
+          "away_team": "Iran",
+          "home_goals": 1,
+          "away_goals": 1,
+          "exp_home": 1.523,
+          "exp_away": 1.726,
+          "probs": {
+            "home": 34.1,
+            "draw": 23.1,
+            "away": 42.8
+          },
+          "actual": "X",
+          "predicted": "X",
+          "correct": true,
+          "pred_prob": 23.1
+        },
+        {
+          "id": "grupos-067",
+          "round": "grupos",
+          "round_name": "Fase de grupos",
+          "date": "2026-06-27",
+          "home_team": "DR Congo",
+          "away_team": "Uzbekistan",
+          "home_goals": 3,
+          "away_goals": 1,
+          "exp_home": 1.768,
+          "exp_away": 1.534,
+          "probs": {
+            "home": 43.5,
+            "draw": 22.9,
+            "away": 33.7
+          },
+          "actual": "1",
+          "predicted": "X",
+          "correct": false,
+          "pred_prob": 22.9
+        },
+        {
+          "id": "grupos-068",
+          "round": "grupos",
+          "round_name": "Fase de grupos",
+          "date": "2026-06-27",
+          "home_team": "Panama",
+          "away_team": "England",
+          "home_goals": 0,
+          "away_goals": 2,
+          "exp_home": 1.073,
+          "exp_away": 2.44,
+          "probs": {
+            "home": 14.9,
+            "draw": 17.6,
+            "away": 67.4
+          },
+          "actual": "2",
+          "predicted": "2",
+          "correct": true,
+          "pred_prob": 67.4
+        },
+        {
+          "id": "grupos-069",
+          "round": "grupos",
+          "round_name": "Fase de grupos",
+          "date": "2026-06-27",
+          "home_team": "Croatia",
+          "away_team": "Ghana",
+          "home_goals": 2,
+          "away_goals": 1,
+          "exp_home": 2.132,
+          "exp_away": 1.093,
+          "probs": {
+            "home": 61.1,
+            "draw": 20.3,
+            "away": 18.6
+          },
+          "actual": "1",
+          "predicted": "1",
+          "correct": true,
+          "pred_prob": 61.1
+        },
+        {
+          "id": "grupos-070",
+          "round": "grupos",
+          "round_name": "Fase de grupos",
+          "date": "2026-06-27",
+          "home_team": "New Zealand",
+          "away_team": "Belgium",
+          "home_goals": 1,
+          "away_goals": 5,
+          "exp_home": 1.118,
+          "exp_away": 2.319,
+          "probs": {
+            "home": 17.0,
+            "draw": 18.8,
+            "away": 64.2
+          },
+          "actual": "2",
+          "predicted": "2",
+          "correct": true,
+          "pred_prob": 64.2
+        },
+        {
+          "id": "grupos-071",
+          "round": "grupos",
+          "round_name": "Fase de grupos",
+          "date": "2026-06-28",
+          "home_team": "Algeria",
+          "away_team": "Austria",
+          "home_goals": 3,
+          "away_goals": 3,
+          "exp_home": 1.641,
+          "exp_away": 1.595,
+          "probs": {
+            "home": 39.3,
+            "draw": 23.3,
+            "away": 37.4
+          },
+          "actual": "X",
+          "predicted": "X",
+          "correct": true,
+          "pred_prob": 23.3
+        },
+        {
+          "id": "grupos-072",
+          "round": "grupos",
+          "round_name": "Fase de grupos",
+          "date": "2026-06-28",
+          "home_team": "Jordan",
+          "away_team": "Argentina",
+          "home_goals": 1,
+          "away_goals": 3,
+          "exp_home": 0.91,
+          "exp_away": 3.349,
+          "probs": {
+            "home": 6.4,
+            "draw": 10.4,
+            "away": 83.1
+          },
+          "actual": "2",
+          "predicted": "2",
+          "correct": true,
+          "pred_prob": 83.1
+        }
+      ]
+    },
+    {
+      "id": "r32",
+      "name": "Dieciseisavos de final",
+      "short": "R32",
+      "period": {
+        "start": "2026-06-28",
+        "end": "2026-07-04"
+      },
+      "summary": {
+        "matches": 16,
+        "correct": 15,
+        "accuracy": 0.9375,
+        "mae": {
+          "home": 0.5536249999999999,
+          "away": 0.7643125,
+          "total": 1.1293125
+        }
+      },
+      "distribution": {
+        "real": {
+          "1": 11,
+          "X": 3,
+          "2": 2
+        },
+        "predicted": {
+          "1": 12,
+          "X": 2,
+          "2": 2
+        }
+      },
+      "confusion": {
+        "labels": [
+          "1",
+          "X",
+          "2"
+        ],
+        "matrix": [
+          [
+            11,
+            0,
+            0
+          ],
+          [
+            1,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            2
+          ]
+        ]
+      },
+      "confidence": [
+        {
+          "range": "0%-49%",
+          "min": 0,
+          "max": 49,
+          "matches": 8,
+          "correct": 7,
+          "accuracy": 0.875
+        },
+        {
+          "range": "50%-59%",
+          "min": 50,
+          "max": 59,
+          "matches": 2,
+          "correct": 2,
+          "accuracy": 1.0
+        },
+        {
+          "range": "60%-69%",
+          "min": 60,
+          "max": 69,
+          "matches": 4,
+          "correct": 4,
+          "accuracy": 1.0
+        },
+        {
+          "range": "70%-79%",
+          "min": 70,
+          "max": 79,
+          "matches": 2,
+          "correct": 2,
+          "accuracy": 1.0
+        }
+      ],
+      "matches": [
+        {
+          "id": "r32-001",
+          "round": "r32",
+          "round_name": "Dieciseisavos de final",
+          "date": "2026-06-28",
+          "home_team": "South Africa",
+          "away_team": "Canada",
+          "home_goals": 0,
+          "away_goals": 1,
+          "exp_home": 1.17,
+          "exp_away": 1.839,
+          "probs": {
+            "home": 24.2,
+            "draw": 22.8,
+            "away": 53.0
+          },
+          "actual": "2",
+          "predicted": "2",
+          "correct": true,
+          "pred_prob": 53.0
+        },
+        {
+          "id": "r32-002",
+          "round": "r32",
+          "round_name": "Dieciseisavos de final",
+          "date": "2026-06-29",
+          "home_team": "Germany",
+          "away_team": "Paraguay",
+          "home_goals": 1,
+          "away_goals": 1,
+          "exp_home": 2.011,
+          "exp_away": 1.564,
+          "probs": {
+            "home": 48.3,
+            "draw": 21.5,
+            "away": 30.2
+          },
+          "actual": "X",
+          "predicted": "1",
+          "correct": false,
+          "pred_prob": 48.3
+        },
+        {
+          "id": "r32-003",
+          "round": "r32",
+          "round_name": "Dieciseisavos de final",
+          "date": "2026-06-29",
+          "home_team": "Brazil",
+          "away_team": "Japan",
+          "home_goals": 2,
+          "away_goals": 1,
+          "exp_home": 1.905,
+          "exp_away": 1.428,
+          "probs": {
+            "home": 48.8,
+            "draw": 22.3,
+            "away": 29.0
+          },
+          "actual": "1",
+          "predicted": "1",
+          "correct": true,
+          "pred_prob": 48.8
+        },
+        {
+          "id": "r32-004",
+          "round": "r32",
+          "round_name": "Dieciseisavos de final",
+          "date": "2026-06-30",
+          "home_team": "Ivory Coast",
+          "away_team": "Norway",
+          "home_goals": 1,
+          "away_goals": 2,
+          "exp_home": 1.54,
+          "exp_away": 1.839,
+          "probs": {
+            "home": 32.6,
+            "draw": 22.5,
+            "away": 45.0
+          },
+          "actual": "2",
+          "predicted": "2",
+          "correct": true,
+          "pred_prob": 45.0
+        },
+        {
+          "id": "r32-005",
+          "round": "r32",
+          "round_name": "Dieciseisavos de final",
+          "date": "2026-06-30",
+          "home_team": "Netherlands",
+          "away_team": "Morocco",
+          "home_goals": 1,
+          "away_goals": 1,
+          "exp_home": 1.715,
+          "exp_away": 1.668,
+          "probs": {
+            "home": 39.6,
+            "draw": 22.7,
+            "away": 37.7
+          },
+          "actual": "X",
+          "predicted": "X",
+          "correct": true,
+          "pred_prob": 22.7
+        },
+        {
+          "id": "r32-006",
+          "round": "r32",
+          "round_name": "Dieciseisavos de final",
+          "date": "2026-06-30",
+          "home_team": "France",
+          "away_team": "Sweden",
+          "home_goals": 3,
+          "away_goals": 0,
+          "exp_home": 2.7,
+          "exp_away": 1.107,
+          "probs": {
+            "home": 71.0,
+            "draw": 15.8,
+            "away": 13.1
+          },
+          "actual": "1",
+          "predicted": "1",
+          "correct": true,
+          "pred_prob": 71.0
+        },
+        {
+          "id": "r32-007",
+          "round": "r32",
+          "round_name": "Dieciseisavos de final",
+          "date": "2026-07-01",
+          "home_team": "Mexico",
+          "away_team": "Ecuador",
+          "home_goals": 2,
+          "away_goals": 0,
+          "exp_home": 1.991,
+          "exp_away": 1.139,
+          "probs": {
+            "home": 57.1,
+            "draw": 21.5,
+            "away": 21.4
+          },
+          "actual": "1",
+          "predicted": "1",
+          "correct": true,
+          "pred_prob": 57.1
+        },
+        {
+          "id": "r32-008",
+          "round": "r32",
+          "round_name": "Dieciseisavos de final",
+          "date": "2026-07-01",
+          "home_team": "England",
+          "away_team": "DR Congo",
+          "home_goals": 2,
+          "away_goals": 1,
+          "exp_home": 2.214,
+          "exp_away": 1.021,
+          "probs": {
+            "home": 64.4,
+            "draw": 19.3,
+            "away": 16.3
+          },
+          "actual": "1",
+          "predicted": "1",
+          "correct": true,
+          "pred_prob": 64.4
+        },
+        {
+          "id": "r32-009",
+          "round": "r32",
+          "round_name": "Dieciseisavos de final",
+          "date": "2026-07-01",
+          "home_team": "Belgium",
+          "away_team": "Senegal",
+          "home_goals": 3,
+          "away_goals": 2,
+          "exp_home": 1.999,
+          "exp_away": 1.572,
+          "probs": {
+            "home": 47.8,
+            "draw": 21.6,
+            "away": 30.6
+          },
+          "actual": "1",
+          "predicted": "1",
+          "correct": true,
+          "pred_prob": 47.8
+        },
+        {
+          "id": "r32-010",
+          "round": "r32",
+          "round_name": "Dieciseisavos de final",
+          "date": "2026-07-02",
+          "home_team": "Spain",
+          "away_team": "Austria",
+          "home_goals": 3,
+          "away_goals": 0,
+          "exp_home": 2.212,
+          "exp_away": 1.099,
+          "probs": {
+            "home": 62.6,
+            "draw": 19.6,
+            "away": 17.8
+          },
+          "actual": "1",
+          "predicted": "1",
+          "correct": true,
+          "pred_prob": 62.6
+        },
+        {
+          "id": "r32-011",
+          "round": "r32",
+          "round_name": "Dieciseisavos de final",
+          "date": "2026-07-02",
+          "home_team": "United States",
+          "away_team": "Bosnia and Herzegovina",
+          "home_goals": 2,
+          "away_goals": 0,
+          "exp_home": 2.441,
+          "exp_away": 1.122,
+          "probs": {
+            "home": 66.4,
+            "draw": 17.8,
+            "away": 15.8
+          },
+          "actual": "1",
+          "predicted": "1",
+          "correct": true,
+          "pred_prob": 66.4
+        },
+        {
+          "id": "r32-012",
+          "round": "r32",
+          "round_name": "Dieciseisavos de final",
+          "date": "2026-07-02",
+          "home_team": "Portugal",
+          "away_team": "Croatia",
+          "home_goals": 2,
+          "away_goals": 1,
+          "exp_home": 1.97,
+          "exp_away": 1.515,
+          "probs": {
+            "home": 48.4,
+            "draw": 21.8,
+            "away": 29.8
+          },
+          "actual": "1",
+          "predicted": "1",
+          "correct": true,
+          "pred_prob": 48.4
+        },
+        {
+          "id": "r32-013",
+          "round": "r32",
+          "round_name": "Dieciseisavos de final",
+          "date": "2026-07-03",
+          "home_team": "Argentina",
+          "away_team": "Cape Verde",
+          "home_goals": 3,
+          "away_goals": 2,
+          "exp_home": 2.563,
+          "exp_away": 0.906,
+          "probs": {
+            "home": 73.1,
+            "draw": 15.8,
+            "away": 11.1
+          },
+          "actual": "1",
+          "predicted": "1",
+          "correct": true,
+          "pred_prob": 73.1
+        },
+        {
+          "id": "r32-014",
+          "round": "r32",
+          "round_name": "Dieciseisavos de final",
+          "date": "2026-07-03",
+          "home_team": "Australia",
+          "away_team": "Egypt",
+          "home_goals": 1,
+          "away_goals": 1,
+          "exp_home": 1.679,
+          "exp_away": 1.593,
+          "probs": {
+            "home": 40.3,
+            "draw": 23.1,
+            "away": 36.6
+          },
+          "actual": "X",
+          "predicted": "X",
+          "correct": true,
+          "pred_prob": 23.1
+        },
+        {
+          "id": "r32-015",
+          "round": "r32",
+          "round_name": "Dieciseisavos de final",
+          "date": "2026-07-03",
+          "home_team": "Switzerland",
+          "away_team": "Algeria",
+          "home_goals": 2,
+          "away_goals": 0,
+          "exp_home": 1.874,
+          "exp_away": 1.596,
+          "probs": {
+            "home": 44.6,
+            "draw": 22.2,
+            "away": 33.2
+          },
+          "actual": "1",
+          "predicted": "1",
+          "correct": true,
+          "pred_prob": 44.6
+        },
+        {
+          "id": "r32-016",
+          "round": "r32",
+          "round_name": "Dieciseisavos de final",
+          "date": "2026-07-04",
+          "home_team": "Colombia",
+          "away_team": "Ghana",
+          "home_goals": 1,
+          "away_goals": 0,
+          "exp_home": 2.302,
+          "exp_away": 0.855,
+          "probs": {
+            "home": 69.9,
+            "draw": 17.8,
+            "away": 12.3
+          },
+          "actual": "1",
+          "predicted": "1",
+          "correct": true,
+          "pred_prob": 69.9
+        }
+      ]
+    },
+    {
+      "id": "octavos",
+      "name": "Octavos de final",
+      "short": "Octavos",
+      "period": {
+        "start": "2026-07-04",
+        "end": "2026-07-07"
+      },
+      "summary": {
+        "matches": 8,
+        "correct": 4,
+        "accuracy": 0.5,
+        "mae": {
+          "home": 0.963375,
+          "away": 1.347875,
+          "total": 1.73225
+        }
+      },
+      "distribution": {
+        "real": {
+          "1": 1,
+          "X": 1,
+          "2": 6
+        },
+        "predicted": {
+          "1": 3,
+          "X": 1,
+          "2": 4
+        }
+      },
+      "confusion": {
+        "labels": [
+          "1",
+          "X",
+          "2"
+        ],
+        "matrix": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            2,
+            1,
+            3
+          ]
+        ]
+      },
+      "confidence": [
+        {
+          "range": "0%-49%",
+          "min": 0,
+          "max": 49,
+          "matches": 3,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        {
+          "range": "50%-59%",
+          "min": 50,
+          "max": 59,
+          "matches": 3,
+          "correct": 2,
+          "accuracy": 0.6666666666666666
+        },
+        {
+          "range": "60%-69%",
+          "min": 60,
+          "max": 69,
+          "matches": 2,
+          "correct": 2,
+          "accuracy": 1.0
+        }
+      ],
+      "matches": [
+        {
+          "id": "octavos-001",
+          "round": "octavos",
+          "round_name": "Octavos de final",
+          "date": "2026-07-04",
+          "home_team": "Paraguay",
+          "away_team": "France",
+          "home_goals": 0,
+          "away_goals": 1,
+          "exp_home": 1.12,
+          "exp_away": 2.327,
+          "probs": {
+            "home": 16.9,
+            "draw": 18.7,
+            "away": 64.3
+          },
+          "actual": "2",
+          "predicted": "2",
+          "correct": true,
+          "pred_prob": 64.3
+        },
+        {
+          "id": "octavos-002",
+          "round": "octavos",
+          "round_name": "Octavos de final",
+          "date": "2026-07-04",
+          "home_team": "Canada",
+          "away_team": "Morocco",
+          "home_goals": 0,
+          "away_goals": 3,
+          "exp_home": 1.339,
+          "exp_away": 1.931,
+          "probs": {
+            "home": 26.6,
+            "draw": 22.1,
+            "away": 51.3
+          },
+          "actual": "2",
+          "predicted": "2",
+          "correct": true,
+          "pred_prob": 51.3
+        },
+        {
+          "id": "octavos-003",
+          "round": "octavos",
+          "round_name": "Octavos de final",
+          "date": "2026-07-05",
+          "home_team": "Brazil",
+          "away_team": "Norway",
+          "home_goals": 1,
+          "away_goals": 2,
+          "exp_home": 2.089,
+          "exp_away": 1.335,
+          "probs": {
+            "home": 54.8,
+            "draw": 21.0,
+            "away": 24.2
+          },
+          "actual": "2",
+          "predicted": "1",
+          "correct": false,
+          "pred_prob": 54.8
+        },
+        {
+          "id": "octavos-004",
+          "round": "octavos",
+          "round_name": "Octavos de final",
+          "date": "2026-07-06",
+          "home_team": "Portugal",
+          "away_team": "Spain",
+          "home_goals": 0,
+          "away_goals": 1,
+          "exp_home": 1.344,
+          "exp_away": 1.895,
+          "probs": {
+            "home": 27.2,
+            "draw": 22.4,
+            "away": 50.4
+          },
+          "actual": "2",
+          "predicted": "2",
+          "correct": true,
+          "pred_prob": 50.4
+        },
+        {
+          "id": "octavos-005",
+          "round": "octavos",
+          "round_name": "Octavos de final",
+          "date": "2026-07-06",
+          "home_team": "Mexico",
+          "away_team": "England",
+          "home_goals": 2,
+          "away_goals": 3,
+          "exp_home": 1.81,
+          "exp_away": 1.369,
+          "probs": {
+            "home": 47.9,
+            "draw": 22.9,
+            "away": 29.1
+          },
+          "actual": "2",
+          "predicted": "1",
+          "correct": false,
+          "pred_prob": 47.9
+        },
+        {
+          "id": "octavos-006",
+          "round": "octavos",
+          "round_name": "Octavos de final",
+          "date": "2026-07-07",
+          "home_team": "United States",
+          "away_team": "Belgium",
+          "home_goals": 1,
+          "away_goals": 4,
+          "exp_home": 1.582,
+          "exp_away": 1.519,
+          "probs": {
+            "home": 39.4,
+            "draw": 23.8,
+            "away": 36.7
+          },
+          "actual": "2",
+          "predicted": "X",
+          "correct": false,
+          "pred_prob": 23.8
+        },
+        {
+          "id": "octavos-007",
+          "round": "octavos",
+          "round_name": "Octavos de final",
+          "date": "2026-07-07",
+          "home_team": "Argentina",
+          "away_team": "Egypt",
+          "home_goals": 3,
+          "away_goals": 2,
+          "exp_home": 2.363,
+          "exp_away": 1.052,
+          "probs": {
+            "home": 66.5,
+            "draw": 18.2,
+            "away": 15.3
+          },
+          "actual": "1",
+          "predicted": "1",
+          "correct": true,
+          "pred_prob": 66.5
+        },
+        {
+          "id": "octavos-008",
+          "round": "octavos",
+          "round_name": "Octavos de final",
+          "date": "2026-07-07",
+          "home_team": "Switzerland",
+          "away_team": "Colombia",
+          "home_goals": 0,
+          "away_goals": 0,
+          "exp_home": 1.406,
+          "exp_away": 1.767,
+          "probs": {
+            "home": 30.7,
+            "draw": 23.1,
+            "away": 46.1
+          },
+          "actual": "X",
+          "predicted": "2",
+          "correct": false,
+          "pred_prob": 46.1
+        }
+      ]
+    },
+    {
+      "id": "cuartos",
+      "name": "Cuartos de final",
+      "short": "Cuartos",
+      "period": {
+        "start": "2026-07-09",
+        "end": "2026-07-12"
+      },
+      "summary": {
+        "matches": 4,
+        "correct": 4,
+        "accuracy": 1.0,
+        "mae": {
+          "home": 0.3895,
+          "away": 0.4285,
+          "total": 0.723
+        }
+      },
+      "distribution": {
+        "real": {
+          "1": 3,
+          "X": 0,
+          "2": 1
+        },
+        "predicted": {
+          "1": 3,
+          "X": 0,
+          "2": 1
+        }
+      },
+      "confusion": {
+        "labels": [
+          "1",
+          "X",
+          "2"
+        ],
+        "matrix": [
+          [
+            3,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      "confidence": [
+        {
+          "range": "0%-49%",
+          "min": 0,
+          "max": 49,
+          "matches": 1,
+          "correct": 1,
+          "accuracy": 1.0
+        },
+        {
+          "range": "50%-59%",
+          "min": 50,
+          "max": 59,
+          "matches": 1,
+          "correct": 1,
+          "accuracy": 1.0
+        },
+        {
+          "range": "60%-69%",
+          "min": 60,
+          "max": 69,
+          "matches": 2,
+          "correct": 2,
+          "accuracy": 1.0
+        }
+      ],
+      "matches": [
+        {
+          "id": "cuartos-001",
+          "round": "cuartos",
+          "round_name": "Cuartos de final",
+          "date": "2026-07-09",
+          "home_team": "France",
+          "away_team": "Morocco",
+          "home_goals": 2,
+          "away_goals": 0,
+          "exp_home": 1.973,
+          "exp_away": 1.325,
+          "probs": {
+            "home": 52.5,
+            "draw": 21.8,
+            "away": 25.6
+          },
+          "actual": "1",
+          "predicted": "1",
+          "correct": true,
+          "pred_prob": 52.5
+        },
+        {
+          "id": "cuartos-002",
+          "round": "cuartos",
+          "round_name": "Cuartos de final",
+          "date": "2026-07-10",
+          "home_team": "Spain",
+          "away_team": "Belgium",
+          "home_goals": 2,
+          "away_goals": 1,
+          "exp_home": 2.196,
+          "exp_away": 1.19,
+          "probs": {
+            "home": 60.2,
+            "draw": 20.0,
+            "away": 19.8
+          },
+          "actual": "1",
+          "predicted": "1",
+          "correct": true,
+          "pred_prob": 60.2
+        },
+        {
+          "id": "cuartos-003",
+          "round": "cuartos",
+          "round_name": "Cuartos de final",
+          "date": "2026-07-11",
+          "home_team": "Norway",
+          "away_team": "England",
+          "home_goals": 1,
+          "away_goals": 2,
+          "exp_home": 1.513,
+          "exp_away": 2.036,
+          "probs": {
+            "home": 28.7,
+            "draw": 21.4,
+            "away": 49.9
+          },
+          "actual": "2",
+          "predicted": "2",
+          "correct": true,
+          "pred_prob": 49.9
+        },
+        {
+          "id": "cuartos-004",
+          "round": "cuartos",
+          "round_name": "Cuartos de final",
+          "date": "2026-07-12",
+          "home_team": "Argentina",
+          "away_team": "Switzerland",
+          "home_goals": 3,
+          "away_goals": 1,
+          "exp_home": 2.178,
+          "exp_away": 1.163,
+          "probs": {
+            "home": 60.5,
+            "draw": 20.1,
+            "away": 19.5
+          },
+          "actual": "1",
+          "predicted": "1",
+          "correct": true,
+          "pred_prob": 60.5
+        }
+      ]
+    }
+  ],
+  "matches": [
+    {
+      "id": "grupos-001",
+      "round": "grupos",
+      "round_name": "Fase de grupos",
+      "date": "2026-06-11",
+      "home_team": "Mexico",
+      "away_team": "South Africa",
+      "home_goals": 2,
+      "away_goals": 0,
+      "exp_home": 2.545,
+      "exp_away": 0.673,
+      "probs": {
+        "home": 77.9,
+        "draw": 14.4,
+        "away": 7.7
+      },
+      "actual": "1",
+      "predicted": "1",
+      "correct": true,
+      "pred_prob": 77.9
+    },
+    {
+      "id": "grupos-002",
+      "round": "grupos",
+      "round_name": "Fase de grupos",
+      "date": "2026-06-11",
+      "home_team": "South Korea",
+      "away_team": "Czech Republic",
+      "home_goals": 2,
+      "away_goals": 1,
+      "exp_home": 1.846,
+      "exp_away": 1.53,
+      "probs": {
+        "home": 45.3,
+        "draw": 22.5,
+        "away": 32.2
+      },
+      "actual": "1",
+      "predicted": "1",
+      "correct": true,
+      "pred_prob": 45.3
+    },
+    {
+      "id": "grupos-003",
+      "round": "grupos",
+      "round_name": "Fase de grupos",
+      "date": "2026-06-12",
+      "home_team": "United States",
+      "away_team": "Paraguay",
+      "home_goals": 4,
+      "away_goals": 1,
+      "exp_home": 1.629,
+      "exp_away": 1.517,
+      "probs": {
+        "home": 40.6,
+        "draw": 23.6,
+        "away": 35.8
+      },
+      "actual": "1",
+      "predicted": "X",
+      "correct": false,
+      "pred_prob": 23.6
+    },
+    {
+      "id": "grupos-004",
+      "round": "grupos",
+      "round_name": "Fase de grupos",
+      "date": "2026-06-12",
+      "home_team": "Canada",
+      "away_team": "Bosnia and Herzegovina",
+      "home_goals": 1,
+      "away_goals": 1,
+      "exp_home": 2.449,
+      "exp_away": 0.753,
+      "probs": {
+        "home": 74.7,
+        "draw": 15.8,
+        "away": 9.5
+      },
+      "actual": "X",
+      "predicted": "1",
+      "correct": false,
+      "pred_prob": 74.7
+    },
+    {
+      "id": "grupos-005",
+      "round": "grupos",
+      "round_name": "Fase de grupos",
+      "date": "2026-06-13",
+      "home_team": "Australia",
+      "away_team": "Turkey",
+      "home_goals": 2,
+      "away_goals": 0,
+      "exp_home": 1.454,
+      "exp_away": 1.865,
+      "probs": {
+        "home": 30.2,
+        "draw": 22.5,
+        "away": 47.4
+      },
+      "actual": "1",
+      "predicted": "2",
+      "correct": false,
+      "pred_prob": 47.4
+    },
+    {
+      "id": "grupos-006",
+      "round": "grupos",
+      "round_name": "Fase de grupos",
+      "date": "2026-06-13",
+      "home_team": "Brazil",
+      "away_team": "Morocco",
+      "home_goals": 1,
+      "away_goals": 1,
+      "exp_home": 1.849,
+      "exp_away": 1.676,
+      "probs": {
+        "home": 42.5,
+        "draw": 22.1,
+        "away": 35.4
+      },
+      "actual": "X",
+      "predicted": "X",
+      "correct": true,
+      "pred_prob": 22.1
+    },
+    {
+      "id": "grupos-007",
+      "round": "grupos",
+      "round_name": "Fase de grupos",
+      "date": "2026-06-13",
+      "home_team": "Haiti",
+      "away_team": "Scotland",
+      "home_goals": 0,
+      "away_goals": 1,
+      "exp_home": 1.304,
+      "exp_away": 1.937,
+      "probs": {
+        "home": 25.7,
+        "draw": 22.1,
+        "away": 52.2
+      },
+      "actual": "2",
+      "predicted": "2",
+      "correct": true,
+      "pred_prob": 52.2
+    },
+    {
+      "id": "grupos-008",
+      "round": "grupos",
+      "round_name": "Fase de grupos",
+      "date": "2026-06-13",
+      "home_team": "Qatar",
+      "away_team": "Switzerland",
+      "home_goals": 1,
+      "away_goals": 1,
+      "exp_home": 0.914,
+      "exp_away": 2.433,
+      "probs": {
+        "home": 12.3,
+        "draw": 16.9,
+        "away": 70.8
+      },
+      "actual": "X",
+      "predicted": "2",
+      "correct": false,
+      "pred_prob": 70.8
+    },
+    {
+      "id": "grupos-009",
+      "round": "grupos",
+      "round_name": "Fase de grupos",
+      "date": "2026-06-14",
+      "home_team": "Ivory Coast",
+      "away_team": "Ecuador",
+      "home_goals": 1,
+      "away_goals": 0,
+      "exp_home": 1.203,
+      "exp_away": 2.1,
+      "probs": {
+        "home": 21.3,
+        "draw": 20.8,
+        "away": 58.0
+      },
+      "actual": "1",
+      "predicted": "2",
+      "correct": false,
+      "pred_prob": 58.0
+    },
+    {
+      "id": "grupos-010",
+      "round": "grupos",
+      "round_name": "Fase de grupos",
+      "date": "2026-06-14",
+      "home_team": "Germany",
+      "away_team": "Curaçao",
+      "home_goals": 7,
+      "away_goals": 1,
+      "exp_home": 2.936,
+      "exp_away": 0.981,
+      "probs": {
+        "home": 77.0,
+        "draw": 13.4,
+        "away": 9.5
+      },
+      "actual": "1",
+      "predicted": "1",
+      "correct": true,
+      "pred_prob": 77.0
+    },
+    {
+      "id": "grupos-011",
+      "round": "grupos",
+      "round_name": "Fase de grupos",
+      "date": "2026-06-14",
+      "home_team": "Netherlands",
+      "away_team": "Japan",
+      "home_goals": 2,
+      "away_goals": 2,
+      "exp_home": 1.718,
+      "exp_away": 1.617,
+      "probs": {
+        "home": 40.7,
+        "draw": 22.9,
+        "away": 36.5
+      },
+      "actual": "X",
+      "predicted": "X",
+      "correct": true,
+      "pred_prob": 22.9
+    },
+    {
+      "id": "grupos-012",
+      "round": "grupos",
+      "round_name": "Fase de grupos",
+      "date": "2026-06-14",
+      "home_team": "Sweden",
+      "away_team": "Tunisia",
+      "home_goals": 5,
+      "away_goals": 1,
+      "exp_home": 1.864,
+      "exp_away": 1.522,
+      "probs": {
+        "home": 45.9,
+        "draw": 22.4,
+        "away": 31.7
+      },
+      "actual": "1",
+      "predicted": "1",
+      "correct": true,
+      "pred_prob": 45.9
+    },
+    {
+      "id": "grupos-013",
+      "round": "grupos",
+      "round_name": "Fase de grupos",
+      "date": "2026-06-15",
+      "home_team": "Belgium",
+      "away_team": "Egypt",
+      "home_goals": 1,
+      "away_goals": 1,
+      "exp_home": 2.107,
+      "exp_away": 1.301,
+      "probs": {
+        "home": 55.9,
+        "draw": 20.9,
+        "away": 23.2
+      },
+      "actual": "X",
+      "predicted": "1",
+      "correct": false,
+      "pred_prob": 55.9
+    },
+    {
+      "id": "grupos-014",
+      "round": "grupos",
+      "round_name": "Fase de grupos",
+      "date": "2026-06-15",
+      "home_team": "Spain",
+      "away_team": "Cape Verde",
+      "home_goals": 0,
+      "away_goals": 0,
+      "exp_home": 2.716,
+      "exp_away": 0.963,
+      "probs": {
+        "home": 74.2,
+        "draw": 14.9,
+        "away": 10.8
+      },
+      "actual": "X",
+      "predicted": "1",
+      "correct": false,
+      "pred_prob": 74.2
+    },
+    {
+      "id": "grupos-015",
+      "round": "grupos",
+      "round_name": "Fase de grupos",
+      "date": "2026-06-15",
+      "home_team": "Saudi Arabia",
+      "away_team": "Uruguay",
+      "home_goals": 1,
+      "away_goals": 1,
+      "exp_home": 1.143,
+      "exp_away": 2.24,
+      "probs": {
+        "home": 18.4,
+        "draw": 19.5,
+        "away": 62.1
+      },
+      "actual": "X",
+      "predicted": "2",
+      "correct": false,
+      "pred_prob": 62.1
+    },
+    {
+      "id": "grupos-016",
+      "round": "grupos",
+      "round_name": "Fase de grupos",
+      "date": "2026-06-15",
+      "home_team": "Iran",
+      "away_team": "New Zealand",
+      "home_goals": 2,
+      "away_goals": 2,
+      "exp_home": 2.181,
+      "exp_away": 1.128,
+      "probs": {
+        "home": 61.3,
+        "draw": 19.9,
+        "away": 18.7
+      },
+      "actual": "X",
+      "predicted": "1",
+      "correct": false,
+      "pred_prob": 61.3
+    },
+    {
+      "id": "grupos-017",
+      "round": "grupos",
+      "round_name": "Fase de grupos",
+      "date": "2026-06-16",
+      "home_team": "Iraq",
+      "away_team": "Norway",
+      "home_goals": 1,
+      "away_goals": 4,
+      "exp_home": 1.23,
+      "exp_away": 1.98,
+      "probs": {
+        "home": 23.5,
+        "draw": 21.7,
+        "away": 54.8
+      },
+      "actual": "2",
+      "predicted": "2",
+      "correct": true,
+      "pred_prob": 54.8
+    },
+    {
+      "id": "grupos-018",
+      "round": "grupos",
+      "round_name": "Fase de grupos",
+      "date": "2026-06-16",
+      "home_team": "Argentina",
+      "away_team": "Algeria",
+      "home_goals": 3,
+      "away_goals": 0,
+      "exp_home": 2.27,
+      "exp_away": 1.116,
+      "probs": {
+        "home": 63.3,
+        "draw": 19.2,
+        "away": 17.5
+      },
+      "actual": "1",
+      "predicted": "1",
+      "correct": true,
+      "pred_prob": 63.3
+    },
+    {
+      "id": "grupos-019",
+      "round": "grupos",
+      "round_name": "Fase de grupos",
+      "date": "2026-06-16",
+      "home_team": "France",
+      "away_team": "Senegal",
+      "home_goals": 3,
+      "away_goals": 1,
+      "exp_home": 2.125,
+      "exp_away": 1.327,
+      "probs": {
+        "home": 55.7,
+        "draw": 20.8,
+        "away": 23.5
+      },
+      "actual": "1",
+      "predicted": "1",
+      "correct": true,
+      "pred_prob": 55.7
+    },
+    {
+      "id": "grupos-020",
+      "round": "grupos",
+      "round_name": "Fase de grupos",
+      "date": "2026-06-17",
+      "home_team": "Uzbekistan",
+      "away_team": "Colombia",
+      "home_goals": 1,
+      "away_goals": 3,
+      "exp_home": 1.215,
+      "exp_away": 2.22,
+      "probs": {
+        "home": 20.0,
+        "draw": 19.9,
+        "away": 60.1
+      },
+      "actual": "2",
+      "predicted": "2",
+      "correct": true,
+      "pred_prob": 60.1
+    },
+    {
+      "id": "grupos-021",
+      "round": "grupos",
+      "round_name": "Fase de grupos",
+      "date": "2026-06-17",
+      "home_team": "Austria",
+      "away_team": "Jordan",
+      "home_goals": 3,
+      "away_goals": 1,
+      "exp_home": 2.447,
+      "exp_away": 1.34,
+      "probs": {
+        "home": 61.8,
+        "draw": 18.5,
+        "away": 19.7
+      },
+      "actual": "1",
+      "predicted": "1",
+      "correct": true,
+      "pred_prob": 61.8
+    },
+    {
+      "id": "grupos-022",
+      "round": "grupos",
+      "round_name": "Fase de grupos",
+      "date": "2026-06-17",
+      "home_team": "England",
+      "away_team": "Croatia",
+      "home_goals": 4,
+      "away_goals": 2,
+      "exp_home": 1.975,
+      "exp_away": 1.48,
+      "probs": {
+        "home": 49.2,
+        "draw": 21.8,
+        "away": 29.0
+      },
+      "actual": "1",
+      "predicted": "1",
+      "correct": true,
+      "pred_prob": 49.2
+    },
+    {
+      "id": "grupos-023",
+      "round": "grupos",
+      "round_name": "Fase de grupos",
+      "date": "2026-06-17",
+      "home_team": "Ghana",
+      "away_team": "Panama",
+      "home_goals": 1,
+      "away_goals": 0,
+      "exp_home": 1.215,
+      "exp_away": 2.426,
+      "probs": {
+        "home": 17.7,
+        "draw": 18.3,
+        "away": 64.0
+      },
+      "actual": "1",
+      "predicted": "2",
+      "correct": false,
+      "pred_prob": 64.0
+    },
+    {
+      "id": "grupos-024",
+      "round": "grupos",
+      "round_name": "Fase de grupos",
+      "date": "2026-06-17",
+      "home_team": "Portugal",
+      "away_team": "DR Congo",
+      "home_goals": 1,
+      "away_goals": 1,
+      "exp_home": 2.297,
+      "exp_away": 0.976,
+      "probs": {
+        "home": 67.0,
+        "draw": 18.4,
+        "away": 14.6
+      },
+      "actual": "X",
+      "predicted": "1",
+      "correct": false,
+      "pred_prob": 67.0
+    },
+    {
+      "id": "grupos-025",
+      "round": "grupos",
+      "round_name": "Fase de grupos",
+      "date": "2026-06-18",
+      "home_team": "Czech Republic",
+      "away_team": "South Africa",
+      "home_goals": 1,
+      "away_goals": 1,
+      "exp_home": 1.892,
+      "exp_away": 1.363,
+      "probs": {
+        "home": 49.9,
+        "draw": 22.4,
+        "away": 27.7
+      },
+      "actual": "X",
+      "predicted": "1",
+      "correct": false,
+      "pred_prob": 49.9
+    },
+    {
+      "id": "grupos-026",
+      "round": "grupos",
+      "round_name": "Fase de grupos",
+      "date": "2026-06-18",
+      "home_team": "Switzerland",
+      "away_team": "Bosnia and Herzegovina",
+      "home_goals": 4,
+      "away_goals": 1,
+      "exp_home": 2.129,
+      "exp_away": 1.058,
+      "probs": {
+        "home": 61.9,
+        "draw": 20.2,
+        "away": 17.9
+      },
+      "actual": "1",
+      "predicted": "1",
+      "correct": true,
+      "pred_prob": 61.9
+    },
+    {
+      "id": "grupos-027",
+      "round": "grupos",
+      "round_name": "Fase de grupos",
+      "date": "2026-06-18",
+      "home_team": "Mexico",
+      "away_team": "South Korea",
+      "home_goals": 1,
+      "away_goals": 0,
+      "exp_home": 2.182,
+      "exp_away": 1.084,
+      "probs": {
+        "home": 62.3,
+        "draw": 19.8,
+        "away": 17.9
+      },
+      "actual": "1",
+      "predicted": "1",
+      "correct": true,
+      "pred_prob": 62.3
+    },
+    {
+      "id": "grupos-028",
+      "round": "grupos",
+      "round_name": "Fase de grupos",
+      "date": "2026-06-18",
+      "home_team": "Canada",
+      "away_team": "Qatar",
+      "home_goals": 6,
+      "away_goals": 0,
+      "exp_home": 2.536,
+      "exp_away": 0.713,
+      "probs": {
+        "home": 76.9,
+        "draw": 14.8,
+        "away": 8.3
+      },
+      "actual": "1",
+      "predicted": "1",
+      "correct": true,
+      "pred_prob": 76.9
+    },
+    {
+      "id": "grupos-029",
+      "round": "grupos",
+      "round_name": "Fase de grupos",
+      "date": "2026-06-19",
+      "home_team": "United States",
+      "away_team": "Australia",
+      "home_goals": 2,
+      "away_goals": 0,
+      "exp_home": 1.691,
+      "exp_away": 1.519,
+      "probs": {
+        "home": 42.0,
+        "draw": 23.3,
+        "away": 34.7
+      },
+      "actual": "1",
+      "predicted": "X",
+      "correct": false,
+      "pred_prob": 23.3
+    },
+    {
+      "id": "grupos-030",
+      "round": "grupos",
+      "round_name": "Fase de grupos",
+      "date": "2026-06-19",
+      "home_team": "Scotland",
+      "away_team": "Morocco",
+      "home_goals": 0,
+      "away_goals": 1,
+      "exp_home": 1.29,
+      "exp_away": 1.941,
+      "probs": {
+        "home": 25.3,
+        "draw": 22.1,
+        "away": 52.6
+      },
+      "actual": "2",
+      "predicted": "2",
+      "correct": true,
+      "pred_prob": 52.6
+    },
+    {
+      "id": "grupos-031",
+      "round": "grupos",
+      "round_name": "Fase de grupos",
+      "date": "2026-06-20",
+      "home_team": "Brazil",
+      "away_team": "Haiti",
+      "home_goals": 3,
+      "away_goals": 0,
+      "exp_home": 2.344,
+      "exp_away": 1.027,
+      "probs": {
+        "home": 66.7,
+        "draw": 18.2,
+        "away": 15.1
+      },
+      "actual": "1",
+      "predicted": "1",
+      "correct": true,
+      "pred_prob": 66.7
+    },
+    {
+      "id": "grupos-032",
+      "round": "grupos",
+      "round_name": "Fase de grupos",
+      "date": "2026-06-20",
+      "home_team": "Ecuador",
+      "away_team": "Curaçao",
+      "home_goals": 0,
+      "away_goals": 0,
+      "exp_home": 3.231,
+      "exp_away": 0.95,
+      "probs": {
+        "home": 81.2,
+        "draw": 11.3,
+        "away": 7.5
+      },
+      "actual": "X",
+      "predicted": "1",
+      "correct": false,
+      "pred_prob": 81.2
+    },
+    {
+      "id": "grupos-033",
+      "round": "grupos",
+      "round_name": "Fase de grupos",
+      "date": "2026-06-20",
+      "home_team": "Netherlands",
+      "away_team": "Sweden",
+      "home_goals": 5,
+      "away_goals": 1,
+      "exp_home": 2.173,
+      "exp_away": 1.351,
+      "probs": {
+        "home": 56.2,
+        "draw": 20.5,
+        "away": 23.4
+      },
+      "actual": "1",
+      "predicted": "1",
+      "correct": true,
+      "pred_prob": 56.2
+    },
+    {
+      "id": "grupos-034",
+      "round": "grupos",
+      "round_name": "Fase de grupos",
+      "date": "2026-06-20",
+      "home_team": "Germany",
+      "away_team": "Ivory Coast",
+      "home_goals": 2,
+      "away_goals": 1,
+      "exp_home": 2.192,
+      "exp_away": 1.41,
+      "probs": {
+        "home": 55.3,
+        "draw": 20.4,
+        "away": 24.3
+      },
+      "actual": "1",
+      "predicted": "1",
+      "correct": true,
+      "pred_prob": 55.3
+    },
+    {
+      "id": "grupos-035",
+      "round": "grupos",
+      "round_name": "Fase de grupos",
+      "date": "2026-06-20",
+      "home_team": "Turkey",
+      "away_team": "Paraguay",
+      "home_goals": 0,
+      "away_goals": 1,
+      "exp_home": 1.791,
+      "exp_away": 1.583,
+      "probs": {
+        "home": 43.0,
+        "draw": 22.6,
+        "away": 34.4
+      },
+      "actual": "2",
+      "predicted": "X",
+      "correct": false,
+      "pred_prob": 22.6
+    },
+    {
+      "id": "grupos-036",
+      "round": "grupos",
+      "round_name": "Fase de grupos",
+      "date": "2026-06-21",
+      "home_team": "Belgium",
+      "away_team": "Iran",
+      "home_goals": 0,
+      "away_goals": 0,
+      "exp_home": 1.871,
+      "exp_away": 1.634,
+      "probs": {
+        "home": 43.8,
+        "draw": 22.1,
+        "away": 34.1
+      },
+      "actual": "X",
+      "predicted": "X",
+      "correct": true,
+      "pred_prob": 22.1
+    },
+    {
+      "id": "grupos-037",
+      "round": "grupos",
+      "round_name": "Fase de grupos",
+      "date": "2026-06-21",
+      "home_team": "Uruguay",
+      "away_team": "Cape Verde",
+      "home_goals": 2,
+      "away_goals": 2,
+      "exp_home": 2.18,
+      "exp_away": 1.242,
+      "probs": {
+        "home": 58.7,
+        "draw": 20.2,
+        "away": 21.0
+      },
+      "actual": "X",
+      "predicted": "1",
+      "correct": false,
+      "pred_prob": 58.7
+    },
+    {
+      "id": "grupos-038",
+      "round": "grupos",
+      "round_name": "Fase de grupos",
+      "date": "2026-06-21",
+      "home_team": "New Zealand",
+      "away_team": "Egypt",
+      "home_goals": 1,
+      "away_goals": 3,
+      "exp_home": 1.306,
+      "exp_away": 1.963,
+      "probs": {
+        "home": 25.4,
+        "draw": 21.9,
+        "away": 52.7
+      },
+      "actual": "2",
+      "predicted": "2",
+      "correct": true,
+      "pred_prob": 52.7
+    },
+    {
+      "id": "grupos-039",
+      "round": "grupos",
+      "round_name": "Fase de grupos",
+      "date": "2026-06-21",
+      "home_team": "Tunisia",
+      "away_team": "Japan",
+      "home_goals": 0,
+      "away_goals": 4,
+      "exp_home": 0.919,
+      "exp_away": 2.35,
+      "probs": {
+        "home": 13.1,
+        "draw": 17.7,
+        "away": 69.3
+      },
+      "actual": "2",
+      "predicted": "2",
+      "correct": true,
+      "pred_prob": 69.3
+    },
+    {
+      "id": "grupos-040",
+      "round": "grupos",
+      "round_name": "Fase de grupos",
+      "date": "2026-06-21",
+      "home_team": "Spain",
+      "away_team": "Saudi Arabia",
+      "home_goals": 4,
+      "away_goals": 0,
+      "exp_home": 2.427,
+      "exp_away": 0.964,
+      "probs": {
+        "home": 69.6,
+        "draw": 17.2,
+        "away": 13.2
+      },
+      "actual": "1",
+      "predicted": "1",
+      "correct": true,
+      "pred_prob": 69.6
+    },
+    {
+      "id": "grupos-041",
+      "round": "grupos",
+      "round_name": "Fase de grupos",
+      "date": "2026-06-22",
+      "home_team": "Norway",
+      "away_team": "Senegal",
+      "home_goals": 3,
+      "away_goals": 2,
+      "exp_home": 1.8,
+      "exp_away": 1.57,
+      "probs": {
+        "home": 43.5,
+        "draw": 22.6,
+        "away": 33.9
+      },
+      "actual": "1",
+      "predicted": "X",
+      "correct": false,
+      "pred_prob": 22.6
+    },
+    {
+      "id": "grupos-042",
+      "round": "grupos",
+      "round_name": "Fase de grupos",
+      "date": "2026-06-22",
+      "home_team": "Argentina",
+      "away_team": "Austria",
+      "home_goals": 2,
+      "away_goals": 0,
+      "exp_home": 2.218,
+      "exp_away": 1.114,
+      "probs": {
+        "home": 62.3,
+        "draw": 19.6,
+        "away": 18.0
+      },
+      "actual": "1",
+      "predicted": "1",
+      "correct": true,
+      "pred_prob": 62.3
+    },
+    {
+      "id": "grupos-043",
+      "round": "grupos",
+      "round_name": "Fase de grupos",
+      "date": "2026-06-22",
+      "home_team": "France",
+      "away_team": "Iraq",
+      "home_goals": 3,
+      "away_goals": 0,
+      "exp_home": 2.469,
+      "exp_away": 0.978,
+      "probs": {
+        "home": 70.0,
+        "draw": 17.0,
+        "away": 13.0
+      },
+      "actual": "1",
+      "predicted": "1",
+      "correct": true,
+      "pred_prob": 70.0
+    },
+    {
+      "id": "grupos-044",
+      "round": "grupos",
+      "round_name": "Fase de grupos",
+      "date": "2026-06-23",
+      "home_team": "England",
+      "away_team": "Ghana",
+      "home_goals": 0,
+      "away_goals": 0,
+      "exp_home": 2.571,
+      "exp_away": 0.898,
+      "probs": {
+        "home": 73.4,
+        "draw": 15.7,
+        "away": 10.9
+      },
+      "actual": "X",
+      "predicted": "1",
+      "correct": false,
+      "pred_prob": 73.4
+    },
+    {
+      "id": "grupos-045",
+      "round": "grupos",
+      "round_name": "Fase de grupos",
+      "date": "2026-06-23",
+      "home_team": "Colombia",
+      "away_team": "DR Congo",
+      "home_goals": 1,
+      "away_goals": 0,
+      "exp_home": 2.171,
+      "exp_away": 1.098,
+      "probs": {
+        "home": 61.8,
+        "draw": 19.9,
+        "away": 18.3
+      },
+      "actual": "1",
+      "predicted": "1",
+      "correct": true,
+      "pred_prob": 61.8
+    },
+    {
+      "id": "grupos-046",
+      "round": "grupos",
+      "round_name": "Fase de grupos",
+      "date": "2026-06-23",
+      "home_team": "Portugal",
+      "away_team": "Uzbekistan",
+      "home_goals": 5,
+      "away_goals": 0,
+      "exp_home": 2.224,
+      "exp_away": 1.128,
+      "probs": {
+        "home": 62.2,
+        "draw": 19.6,
+        "away": 18.2
+      },
+      "actual": "1",
+      "predicted": "1",
+      "correct": true,
+      "pred_prob": 62.2
+    },
+    {
+      "id": "grupos-047",
+      "round": "grupos",
+      "round_name": "Fase de grupos",
+      "date": "2026-06-23",
+      "home_team": "Jordan",
+      "away_team": "Algeria",
+      "home_goals": 1,
+      "away_goals": 2,
+      "exp_home": 1.239,
+      "exp_away": 2.672,
+      "probs": {
+        "home": 15.5,
+        "draw": 16.6,
+        "away": 67.8
+      },
+      "actual": "2",
+      "predicted": "2",
+      "correct": true,
+      "pred_prob": 67.8
+    },
+    {
+      "id": "grupos-048",
+      "round": "grupos",
+      "round_name": "Fase de grupos",
+      "date": "2026-06-23",
+      "home_team": "Panama",
+      "away_team": "Croatia",
+      "home_goals": 0,
+      "away_goals": 1,
+      "exp_home": 1.508,
+      "exp_away": 2.081,
+      "probs": {
+        "home": 27.9,
+        "draw": 21.1,
+        "away": 50.9
+      },
+      "actual": "2",
+      "predicted": "2",
+      "correct": true,
+      "pred_prob": 50.9
+    },
+    {
+      "id": "grupos-049",
+      "round": "grupos",
+      "round_name": "Fase de grupos",
+      "date": "2026-06-24",
+      "home_team": "Bosnia and Herzegovina",
+      "away_team": "Qatar",
+      "home_goals": 3,
+      "away_goals": 1,
+      "exp_home": 2.129,
+      "exp_away": 1.557,
+      "probs": {
+        "home": 50.9,
+        "draw": 20.8,
+        "away": 28.3
+      },
+      "actual": "1",
+      "predicted": "1",
+      "correct": true,
+      "pred_prob": 50.9
+    },
+    {
+      "id": "grupos-050",
+      "round": "grupos",
+      "round_name": "Fase de grupos",
+      "date": "2026-06-24",
+      "home_team": "Scotland",
+      "away_team": "Brazil",
+      "home_goals": 0,
+      "away_goals": 3,
+      "exp_home": 1.147,
+      "exp_away": 2.3,
+      "probs": {
+        "home": 17.8,
+        "draw": 19.0,
+        "away": 63.2
+      },
+      "actual": "2",
+      "predicted": "2",
+      "correct": true,
+      "pred_prob": 63.2
+    },
+    {
+      "id": "grupos-051",
+      "round": "grupos",
+      "round_name": "Fase de grupos",
+      "date": "2026-06-24",
+      "home_team": "South Africa",
+      "away_team": "South Korea",
+      "home_goals": 1,
+      "away_goals": 0,
+      "exp_home": 1.051,
+      "exp_away": 2.152,
+      "probs": {
+        "home": 17.5,
+        "draw": 20.0,
+        "away": 62.5
+      },
+      "actual": "1",
+      "predicted": "2",
+      "correct": false,
+      "pred_prob": 62.5
+    },
+    {
+      "id": "grupos-052",
+      "round": "grupos",
+      "round_name": "Fase de grupos",
+      "date": "2026-06-24",
+      "home_team": "Canada",
+      "away_team": "Switzerland",
+      "home_goals": 1,
+      "away_goals": 2,
+      "exp_home": 1.85,
+      "exp_away": 1.254,
+      "probs": {
+        "home": 51.4,
+        "draw": 22.7,
+        "away": 25.9
+      },
+      "actual": "2",
+      "predicted": "1",
+      "correct": false,
+      "pred_prob": 51.4
+    },
+    {
+      "id": "grupos-053",
+      "round": "grupos",
+      "round_name": "Fase de grupos",
+      "date": "2026-06-24",
+      "home_team": "Morocco",
+      "away_team": "Haiti",
+      "home_goals": 4,
+      "away_goals": 2,
+      "exp_home": 2.355,
+      "exp_away": 0.943,
+      "probs": {
+        "home": 68.8,
+        "draw": 17.8,
+        "away": 13.4
+      },
+      "actual": "1",
+      "predicted": "1",
+      "correct": true,
+      "pred_prob": 68.8
+    },
+    {
+      "id": "grupos-054",
+      "round": "grupos",
+      "round_name": "Fase de grupos",
+      "date": "2026-06-24",
+      "home_team": "Mexico",
+      "away_team": "Czech Republic",
+      "home_goals": 3,
+      "away_goals": 0,
+      "exp_home": 2.525,
+      "exp_away": 0.829,
+      "probs": {
+        "home": 74.2,
+        "draw": 15.7,
+        "away": 10.2
+      },
+      "actual": "1",
+      "predicted": "1",
+      "correct": true,
+      "pred_prob": 74.2
+    },
+    {
+      "id": "grupos-055",
+      "round": "grupos",
+      "round_name": "Fase de grupos",
+      "date": "2026-06-25",
+      "home_team": "Paraguay",
+      "away_team": "Australia",
+      "home_goals": 0,
+      "away_goals": 0,
+      "exp_home": 1.76,
+      "exp_away": 1.629,
+      "probs": {
+        "home": 41.4,
+        "draw": 22.6,
+        "away": 35.9
+      },
+      "actual": "X",
+      "predicted": "X",
+      "correct": true,
+      "pred_prob": 22.6
+    },
+    {
+      "id": "grupos-056",
+      "round": "grupos",
+      "round_name": "Fase de grupos",
+      "date": "2026-06-25",
+      "home_team": "Ecuador",
+      "away_team": "Germany",
+      "home_goals": 2,
+      "away_goals": 1,
+      "exp_home": 1.385,
+      "exp_away": 1.949,
+      "probs": {
+        "home": 27.3,
+        "draw": 22.0,
+        "away": 50.7
+      },
+      "actual": "1",
+      "predicted": "2",
+      "correct": false,
+      "pred_prob": 50.7
+    },
+    {
+      "id": "grupos-057",
+      "round": "grupos",
+      "round_name": "Fase de grupos",
+      "date": "2026-06-25",
+      "home_team": "Japan",
+      "away_team": "Sweden",
+      "home_goals": 1,
+      "away_goals": 1,
+      "exp_home": 2.517,
+      "exp_away": 1.21,
+      "probs": {
+        "home": 65.8,
+        "draw": 17.6,
+        "away": 16.6
+      },
+      "actual": "X",
+      "predicted": "1",
+      "correct": false,
+      "pred_prob": 65.8
+    },
+    {
+      "id": "grupos-058",
+      "round": "grupos",
+      "round_name": "Fase de grupos",
+      "date": "2026-06-25",
+      "home_team": "Tunisia",
+      "away_team": "Netherlands",
+      "home_goals": 1,
+      "away_goals": 3,
+      "exp_home": 0.888,
+      "exp_away": 2.958,
+      "probs": {
+        "home": 8.2,
+        "draw": 12.7,
+        "away": 79.1
+      },
+      "actual": "2",
+      "predicted": "2",
+      "correct": true,
+      "pred_prob": 79.1
+    },
+    {
+      "id": "grupos-059",
+      "round": "grupos",
+      "round_name": "Fase de grupos",
+      "date": "2026-06-25",
+      "home_team": "Curaçao",
+      "away_team": "Ivory Coast",
+      "home_goals": 0,
+      "away_goals": 2,
+      "exp_home": 1.045,
+      "exp_away": 2.581,
+      "probs": {
+        "home": 13.2,
+        "draw": 16.4,
+        "away": 70.4
+      },
+      "actual": "2",
+      "predicted": "2",
+      "correct": true,
+      "pred_prob": 70.4
+    },
+    {
+      "id": "grupos-060",
+      "round": "grupos",
+      "round_name": "Fase de grupos",
+      "date": "2026-06-25",
+      "home_team": "United States",
+      "away_team": "Turkey",
+      "home_goals": 2,
+      "away_goals": 3,
+      "exp_home": 1.942,
+      "exp_away": 1.214,
+      "probs": {
+        "home": 54.3,
+        "draw": 22.0,
+        "away": 23.6
+      },
+      "actual": "2",
+      "predicted": "1",
+      "correct": false,
+      "pred_prob": 54.3
+    },
+    {
+      "id": "grupos-061",
+      "round": "grupos",
+      "round_name": "Fase de grupos",
+      "date": "2026-06-26",
+      "home_team": "Iraq",
+      "away_team": "Senegal",
+      "home_goals": 0,
+      "away_goals": 5,
+      "exp_home": 1.292,
+      "exp_away": 2.081,
+      "probs": {
+        "home": 23.4,
+        "draw": 21.0,
+        "away": 55.6
+      },
+      "actual": "2",
+      "predicted": "2",
+      "correct": true,
+      "pred_prob": 55.6
+    },
+    {
+      "id": "grupos-062",
+      "round": "grupos",
+      "round_name": "Fase de grupos",
+      "date": "2026-06-26",
+      "home_team": "Cape Verde",
+      "away_team": "Saudi Arabia",
+      "home_goals": 0,
+      "away_goals": 0,
+      "exp_home": 1.655,
+      "exp_away": 1.611,
+      "probs": {
+        "home": 39.4,
+        "draw": 23.2,
+        "away": 37.5
+      },
+      "actual": "X",
+      "predicted": "X",
+      "correct": true,
+      "pred_prob": 23.2
+    },
+    {
+      "id": "grupos-063",
+      "round": "grupos",
+      "round_name": "Fase de grupos",
+      "date": "2026-06-26",
+      "home_team": "Uruguay",
+      "away_team": "Spain",
+      "home_goals": 0,
+      "away_goals": 1,
+      "exp_home": 1.088,
+      "exp_away": 2.296,
+      "probs": {
+        "home": 16.7,
+        "draw": 18.9,
+        "away": 64.4
+      },
+      "actual": "2",
+      "predicted": "2",
+      "correct": true,
+      "pred_prob": 64.4
+    },
+    {
+      "id": "grupos-064",
+      "round": "grupos",
+      "round_name": "Fase de grupos",
+      "date": "2026-06-26",
+      "home_team": "France",
+      "away_team": "Norway",
+      "home_goals": 4,
+      "away_goals": 1,
+      "exp_home": 2.088,
+      "exp_away": 1.29,
+      "probs": {
+        "home": 55.8,
+        "draw": 21.0,
+        "away": 23.3
+      },
+      "actual": "1",
+      "predicted": "1",
+      "correct": true,
+      "pred_prob": 55.8
+    },
+    {
+      "id": "grupos-065",
+      "round": "grupos",
+      "round_name": "Fase de grupos",
+      "date": "2026-06-27",
+      "home_team": "Colombia",
+      "away_team": "Portugal",
+      "home_goals": 0,
+      "away_goals": 0,
+      "exp_home": 1.712,
+      "exp_away": 1.66,
+      "probs": {
+        "home": 39.7,
+        "draw": 22.7,
+        "away": 37.5
+      },
+      "actual": "X",
+      "predicted": "X",
+      "correct": true,
+      "pred_prob": 22.7
+    },
+    {
+      "id": "grupos-066",
+      "round": "grupos",
+      "round_name": "Fase de grupos",
+      "date": "2026-06-27",
+      "home_team": "Egypt",
+      "away_team": "Iran",
+      "home_goals": 1,
+      "away_goals": 1,
+      "exp_home": 1.523,
+      "exp_away": 1.726,
+      "probs": {
+        "home": 34.1,
+        "draw": 23.1,
+        "away": 42.8
+      },
+      "actual": "X",
+      "predicted": "X",
+      "correct": true,
+      "pred_prob": 23.1
+    },
+    {
+      "id": "grupos-067",
+      "round": "grupos",
+      "round_name": "Fase de grupos",
+      "date": "2026-06-27",
+      "home_team": "DR Congo",
+      "away_team": "Uzbekistan",
+      "home_goals": 3,
+      "away_goals": 1,
+      "exp_home": 1.768,
+      "exp_away": 1.534,
+      "probs": {
+        "home": 43.5,
+        "draw": 22.9,
+        "away": 33.7
+      },
+      "actual": "1",
+      "predicted": "X",
+      "correct": false,
+      "pred_prob": 22.9
+    },
+    {
+      "id": "grupos-068",
+      "round": "grupos",
+      "round_name": "Fase de grupos",
+      "date": "2026-06-27",
+      "home_team": "Panama",
+      "away_team": "England",
+      "home_goals": 0,
+      "away_goals": 2,
+      "exp_home": 1.073,
+      "exp_away": 2.44,
+      "probs": {
+        "home": 14.9,
+        "draw": 17.6,
+        "away": 67.4
+      },
+      "actual": "2",
+      "predicted": "2",
+      "correct": true,
+      "pred_prob": 67.4
+    },
+    {
+      "id": "grupos-069",
+      "round": "grupos",
+      "round_name": "Fase de grupos",
+      "date": "2026-06-27",
+      "home_team": "Croatia",
+      "away_team": "Ghana",
+      "home_goals": 2,
+      "away_goals": 1,
+      "exp_home": 2.132,
+      "exp_away": 1.093,
+      "probs": {
+        "home": 61.1,
+        "draw": 20.3,
+        "away": 18.6
+      },
+      "actual": "1",
+      "predicted": "1",
+      "correct": true,
+      "pred_prob": 61.1
+    },
+    {
+      "id": "grupos-070",
+      "round": "grupos",
+      "round_name": "Fase de grupos",
+      "date": "2026-06-27",
+      "home_team": "New Zealand",
+      "away_team": "Belgium",
+      "home_goals": 1,
+      "away_goals": 5,
+      "exp_home": 1.118,
+      "exp_away": 2.319,
+      "probs": {
+        "home": 17.0,
+        "draw": 18.8,
+        "away": 64.2
+      },
+      "actual": "2",
+      "predicted": "2",
+      "correct": true,
+      "pred_prob": 64.2
+    },
+    {
+      "id": "grupos-071",
+      "round": "grupos",
+      "round_name": "Fase de grupos",
+      "date": "2026-06-28",
+      "home_team": "Algeria",
+      "away_team": "Austria",
+      "home_goals": 3,
+      "away_goals": 3,
+      "exp_home": 1.641,
+      "exp_away": 1.595,
+      "probs": {
+        "home": 39.3,
+        "draw": 23.3,
+        "away": 37.4
+      },
+      "actual": "X",
+      "predicted": "X",
+      "correct": true,
+      "pred_prob": 23.3
+    },
+    {
+      "id": "grupos-072",
+      "round": "grupos",
+      "round_name": "Fase de grupos",
+      "date": "2026-06-28",
+      "home_team": "Jordan",
+      "away_team": "Argentina",
+      "home_goals": 1,
+      "away_goals": 3,
+      "exp_home": 0.91,
+      "exp_away": 3.349,
+      "probs": {
+        "home": 6.4,
+        "draw": 10.4,
+        "away": 83.1
+      },
+      "actual": "2",
+      "predicted": "2",
+      "correct": true,
+      "pred_prob": 83.1
+    },
+    {
+      "id": "r32-001",
+      "round": "r32",
+      "round_name": "Dieciseisavos de final",
+      "date": "2026-06-28",
+      "home_team": "South Africa",
+      "away_team": "Canada",
+      "home_goals": 0,
+      "away_goals": 1,
+      "exp_home": 1.17,
+      "exp_away": 1.839,
+      "probs": {
+        "home": 24.2,
+        "draw": 22.8,
+        "away": 53.0
+      },
+      "actual": "2",
+      "predicted": "2",
+      "correct": true,
+      "pred_prob": 53.0
+    },
+    {
+      "id": "r32-002",
+      "round": "r32",
+      "round_name": "Dieciseisavos de final",
+      "date": "2026-06-29",
+      "home_team": "Germany",
+      "away_team": "Paraguay",
+      "home_goals": 1,
+      "away_goals": 1,
+      "exp_home": 2.011,
+      "exp_away": 1.564,
+      "probs": {
+        "home": 48.3,
+        "draw": 21.5,
+        "away": 30.2
+      },
+      "actual": "X",
+      "predicted": "1",
+      "correct": false,
+      "pred_prob": 48.3
+    },
+    {
+      "id": "r32-003",
+      "round": "r32",
+      "round_name": "Dieciseisavos de final",
+      "date": "2026-06-29",
+      "home_team": "Brazil",
+      "away_team": "Japan",
+      "home_goals": 2,
+      "away_goals": 1,
+      "exp_home": 1.905,
+      "exp_away": 1.428,
+      "probs": {
+        "home": 48.8,
+        "draw": 22.3,
+        "away": 29.0
+      },
+      "actual": "1",
+      "predicted": "1",
+      "correct": true,
+      "pred_prob": 48.8
+    },
+    {
+      "id": "r32-004",
+      "round": "r32",
+      "round_name": "Dieciseisavos de final",
+      "date": "2026-06-30",
+      "home_team": "Ivory Coast",
+      "away_team": "Norway",
+      "home_goals": 1,
+      "away_goals": 2,
+      "exp_home": 1.54,
+      "exp_away": 1.839,
+      "probs": {
+        "home": 32.6,
+        "draw": 22.5,
+        "away": 45.0
+      },
+      "actual": "2",
+      "predicted": "2",
+      "correct": true,
+      "pred_prob": 45.0
+    },
+    {
+      "id": "r32-005",
+      "round": "r32",
+      "round_name": "Dieciseisavos de final",
+      "date": "2026-06-30",
+      "home_team": "Netherlands",
+      "away_team": "Morocco",
+      "home_goals": 1,
+      "away_goals": 1,
+      "exp_home": 1.715,
+      "exp_away": 1.668,
+      "probs": {
+        "home": 39.6,
+        "draw": 22.7,
+        "away": 37.7
+      },
+      "actual": "X",
+      "predicted": "X",
+      "correct": true,
+      "pred_prob": 22.7
+    },
+    {
+      "id": "r32-006",
+      "round": "r32",
+      "round_name": "Dieciseisavos de final",
+      "date": "2026-06-30",
+      "home_team": "France",
+      "away_team": "Sweden",
+      "home_goals": 3,
+      "away_goals": 0,
+      "exp_home": 2.7,
+      "exp_away": 1.107,
+      "probs": {
+        "home": 71.0,
+        "draw": 15.8,
+        "away": 13.1
+      },
+      "actual": "1",
+      "predicted": "1",
+      "correct": true,
+      "pred_prob": 71.0
+    },
+    {
+      "id": "r32-007",
+      "round": "r32",
+      "round_name": "Dieciseisavos de final",
+      "date": "2026-07-01",
+      "home_team": "Mexico",
+      "away_team": "Ecuador",
+      "home_goals": 2,
+      "away_goals": 0,
+      "exp_home": 1.991,
+      "exp_away": 1.139,
+      "probs": {
+        "home": 57.1,
+        "draw": 21.5,
+        "away": 21.4
+      },
+      "actual": "1",
+      "predicted": "1",
+      "correct": true,
+      "pred_prob": 57.1
+    },
+    {
+      "id": "r32-008",
+      "round": "r32",
+      "round_name": "Dieciseisavos de final",
+      "date": "2026-07-01",
+      "home_team": "England",
+      "away_team": "DR Congo",
+      "home_goals": 2,
+      "away_goals": 1,
+      "exp_home": 2.214,
+      "exp_away": 1.021,
+      "probs": {
+        "home": 64.4,
+        "draw": 19.3,
+        "away": 16.3
+      },
+      "actual": "1",
+      "predicted": "1",
+      "correct": true,
+      "pred_prob": 64.4
+    },
+    {
+      "id": "r32-009",
+      "round": "r32",
+      "round_name": "Dieciseisavos de final",
+      "date": "2026-07-01",
+      "home_team": "Belgium",
+      "away_team": "Senegal",
+      "home_goals": 3,
+      "away_goals": 2,
+      "exp_home": 1.999,
+      "exp_away": 1.572,
+      "probs": {
+        "home": 47.8,
+        "draw": 21.6,
+        "away": 30.6
+      },
+      "actual": "1",
+      "predicted": "1",
+      "correct": true,
+      "pred_prob": 47.8
+    },
+    {
+      "id": "r32-010",
+      "round": "r32",
+      "round_name": "Dieciseisavos de final",
+      "date": "2026-07-02",
+      "home_team": "Spain",
+      "away_team": "Austria",
+      "home_goals": 3,
+      "away_goals": 0,
+      "exp_home": 2.212,
+      "exp_away": 1.099,
+      "probs": {
+        "home": 62.6,
+        "draw": 19.6,
+        "away": 17.8
+      },
+      "actual": "1",
+      "predicted": "1",
+      "correct": true,
+      "pred_prob": 62.6
+    },
+    {
+      "id": "r32-011",
+      "round": "r32",
+      "round_name": "Dieciseisavos de final",
+      "date": "2026-07-02",
+      "home_team": "United States",
+      "away_team": "Bosnia and Herzegovina",
+      "home_goals": 2,
+      "away_goals": 0,
+      "exp_home": 2.441,
+      "exp_away": 1.122,
+      "probs": {
+        "home": 66.4,
+        "draw": 17.8,
+        "away": 15.8
+      },
+      "actual": "1",
+      "predicted": "1",
+      "correct": true,
+      "pred_prob": 66.4
+    },
+    {
+      "id": "r32-012",
+      "round": "r32",
+      "round_name": "Dieciseisavos de final",
+      "date": "2026-07-02",
+      "home_team": "Portugal",
+      "away_team": "Croatia",
+      "home_goals": 2,
+      "away_goals": 1,
+      "exp_home": 1.97,
+      "exp_away": 1.515,
+      "probs": {
+        "home": 48.4,
+        "draw": 21.8,
+        "away": 29.8
+      },
+      "actual": "1",
+      "predicted": "1",
+      "correct": true,
+      "pred_prob": 48.4
+    },
+    {
+      "id": "r32-013",
+      "round": "r32",
+      "round_name": "Dieciseisavos de final",
+      "date": "2026-07-03",
+      "home_team": "Argentina",
+      "away_team": "Cape Verde",
+      "home_goals": 3,
+      "away_goals": 2,
+      "exp_home": 2.563,
+      "exp_away": 0.906,
+      "probs": {
+        "home": 73.1,
+        "draw": 15.8,
+        "away": 11.1
+      },
+      "actual": "1",
+      "predicted": "1",
+      "correct": true,
+      "pred_prob": 73.1
+    },
+    {
+      "id": "r32-014",
+      "round": "r32",
+      "round_name": "Dieciseisavos de final",
+      "date": "2026-07-03",
+      "home_team": "Australia",
+      "away_team": "Egypt",
+      "home_goals": 1,
+      "away_goals": 1,
+      "exp_home": 1.679,
+      "exp_away": 1.593,
+      "probs": {
+        "home": 40.3,
+        "draw": 23.1,
+        "away": 36.6
+      },
+      "actual": "X",
+      "predicted": "X",
+      "correct": true,
+      "pred_prob": 23.1
+    },
+    {
+      "id": "r32-015",
+      "round": "r32",
+      "round_name": "Dieciseisavos de final",
+      "date": "2026-07-03",
+      "home_team": "Switzerland",
+      "away_team": "Algeria",
+      "home_goals": 2,
+      "away_goals": 0,
+      "exp_home": 1.874,
+      "exp_away": 1.596,
+      "probs": {
+        "home": 44.6,
+        "draw": 22.2,
+        "away": 33.2
+      },
+      "actual": "1",
+      "predicted": "1",
+      "correct": true,
+      "pred_prob": 44.6
+    },
+    {
+      "id": "r32-016",
+      "round": "r32",
+      "round_name": "Dieciseisavos de final",
+      "date": "2026-07-04",
+      "home_team": "Colombia",
+      "away_team": "Ghana",
+      "home_goals": 1,
+      "away_goals": 0,
+      "exp_home": 2.302,
+      "exp_away": 0.855,
+      "probs": {
+        "home": 69.9,
+        "draw": 17.8,
+        "away": 12.3
+      },
+      "actual": "1",
+      "predicted": "1",
+      "correct": true,
+      "pred_prob": 69.9
+    },
+    {
+      "id": "octavos-001",
+      "round": "octavos",
+      "round_name": "Octavos de final",
+      "date": "2026-07-04",
+      "home_team": "Paraguay",
+      "away_team": "France",
+      "home_goals": 0,
+      "away_goals": 1,
+      "exp_home": 1.12,
+      "exp_away": 2.327,
+      "probs": {
+        "home": 16.9,
+        "draw": 18.7,
+        "away": 64.3
+      },
+      "actual": "2",
+      "predicted": "2",
+      "correct": true,
+      "pred_prob": 64.3
+    },
+    {
+      "id": "octavos-002",
+      "round": "octavos",
+      "round_name": "Octavos de final",
+      "date": "2026-07-04",
+      "home_team": "Canada",
+      "away_team": "Morocco",
+      "home_goals": 0,
+      "away_goals": 3,
+      "exp_home": 1.339,
+      "exp_away": 1.931,
+      "probs": {
+        "home": 26.6,
+        "draw": 22.1,
+        "away": 51.3
+      },
+      "actual": "2",
+      "predicted": "2",
+      "correct": true,
+      "pred_prob": 51.3
+    },
+    {
+      "id": "octavos-003",
+      "round": "octavos",
+      "round_name": "Octavos de final",
+      "date": "2026-07-05",
+      "home_team": "Brazil",
+      "away_team": "Norway",
+      "home_goals": 1,
+      "away_goals": 2,
+      "exp_home": 2.089,
+      "exp_away": 1.335,
+      "probs": {
+        "home": 54.8,
+        "draw": 21.0,
+        "away": 24.2
+      },
+      "actual": "2",
+      "predicted": "1",
+      "correct": false,
+      "pred_prob": 54.8
+    },
+    {
+      "id": "octavos-004",
+      "round": "octavos",
+      "round_name": "Octavos de final",
+      "date": "2026-07-06",
+      "home_team": "Portugal",
+      "away_team": "Spain",
+      "home_goals": 0,
+      "away_goals": 1,
+      "exp_home": 1.344,
+      "exp_away": 1.895,
+      "probs": {
+        "home": 27.2,
+        "draw": 22.4,
+        "away": 50.4
+      },
+      "actual": "2",
+      "predicted": "2",
+      "correct": true,
+      "pred_prob": 50.4
+    },
+    {
+      "id": "octavos-005",
+      "round": "octavos",
+      "round_name": "Octavos de final",
+      "date": "2026-07-06",
+      "home_team": "Mexico",
+      "away_team": "England",
+      "home_goals": 2,
+      "away_goals": 3,
+      "exp_home": 1.81,
+      "exp_away": 1.369,
+      "probs": {
+        "home": 47.9,
+        "draw": 22.9,
+        "away": 29.1
+      },
+      "actual": "2",
+      "predicted": "1",
+      "correct": false,
+      "pred_prob": 47.9
+    },
+    {
+      "id": "octavos-006",
+      "round": "octavos",
+      "round_name": "Octavos de final",
+      "date": "2026-07-07",
+      "home_team": "United States",
+      "away_team": "Belgium",
+      "home_goals": 1,
+      "away_goals": 4,
+      "exp_home": 1.582,
+      "exp_away": 1.519,
+      "probs": {
+        "home": 39.4,
+        "draw": 23.8,
+        "away": 36.7
+      },
+      "actual": "2",
+      "predicted": "X",
+      "correct": false,
+      "pred_prob": 23.8
+    },
+    {
+      "id": "octavos-007",
+      "round": "octavos",
+      "round_name": "Octavos de final",
+      "date": "2026-07-07",
+      "home_team": "Argentina",
+      "away_team": "Egypt",
+      "home_goals": 3,
+      "away_goals": 2,
+      "exp_home": 2.363,
+      "exp_away": 1.052,
+      "probs": {
+        "home": 66.5,
+        "draw": 18.2,
+        "away": 15.3
+      },
+      "actual": "1",
+      "predicted": "1",
+      "correct": true,
+      "pred_prob": 66.5
+    },
+    {
+      "id": "octavos-008",
+      "round": "octavos",
+      "round_name": "Octavos de final",
+      "date": "2026-07-07",
+      "home_team": "Switzerland",
+      "away_team": "Colombia",
+      "home_goals": 0,
+      "away_goals": 0,
+      "exp_home": 1.406,
+      "exp_away": 1.767,
+      "probs": {
+        "home": 30.7,
+        "draw": 23.1,
+        "away": 46.1
+      },
+      "actual": "X",
+      "predicted": "2",
+      "correct": false,
+      "pred_prob": 46.1
+    },
+    {
+      "id": "cuartos-001",
+      "round": "cuartos",
+      "round_name": "Cuartos de final",
+      "date": "2026-07-09",
+      "home_team": "France",
+      "away_team": "Morocco",
+      "home_goals": 2,
+      "away_goals": 0,
+      "exp_home": 1.973,
+      "exp_away": 1.325,
+      "probs": {
+        "home": 52.5,
+        "draw": 21.8,
+        "away": 25.6
+      },
+      "actual": "1",
+      "predicted": "1",
+      "correct": true,
+      "pred_prob": 52.5
+    },
+    {
+      "id": "cuartos-002",
+      "round": "cuartos",
+      "round_name": "Cuartos de final",
+      "date": "2026-07-10",
+      "home_team": "Spain",
+      "away_team": "Belgium",
+      "home_goals": 2,
+      "away_goals": 1,
+      "exp_home": 2.196,
+      "exp_away": 1.19,
+      "probs": {
+        "home": 60.2,
+        "draw": 20.0,
+        "away": 19.8
+      },
+      "actual": "1",
+      "predicted": "1",
+      "correct": true,
+      "pred_prob": 60.2
+    },
+    {
+      "id": "cuartos-003",
+      "round": "cuartos",
+      "round_name": "Cuartos de final",
+      "date": "2026-07-11",
+      "home_team": "Norway",
+      "away_team": "England",
+      "home_goals": 1,
+      "away_goals": 2,
+      "exp_home": 1.513,
+      "exp_away": 2.036,
+      "probs": {
+        "home": 28.7,
+        "draw": 21.4,
+        "away": 49.9
+      },
+      "actual": "2",
+      "predicted": "2",
+      "correct": true,
+      "pred_prob": 49.9
+    },
+    {
+      "id": "cuartos-004",
+      "round": "cuartos",
+      "round_name": "Cuartos de final",
+      "date": "2026-07-12",
+      "home_team": "Argentina",
+      "away_team": "Switzerland",
+      "home_goals": 3,
+      "away_goals": 1,
+      "exp_home": 2.178,
+      "exp_away": 1.163,
+      "probs": {
+        "home": 60.5,
+        "draw": 20.1,
+        "away": 19.5
+      },
+      "actual": "1",
+      "predicted": "1",
+      "correct": true,
+      "pred_prob": 60.5
+    }
+  ]
+}
