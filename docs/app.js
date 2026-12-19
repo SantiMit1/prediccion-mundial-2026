@@ -994,18 +994,62 @@
     if (reduce || !('IntersectionObserver' in window)) return;
     var els = document.querySelectorAll('.reveal');
     if (!els.length) return;
+
+    function reveal(el) {
+      if (el.classList.contains('is-visible')) return;
+      el.classList.add('is-visible');
+      observer.unobserve(el);
+    }
+
+    // threshold 0: los elementos más altos que el viewport (p. ej. #partidos en mobile)
+    // nunca alcanzan una proporción de intersección mayor que 0,05.
     var observer = new IntersectionObserver(function (entries) {
       entries.forEach(function (entry) {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('is-visible');
-          observer.unobserve(entry.target);
-        }
+        if (entry.isIntersecting) reveal(entry.target);
       });
-    }, { threshold: 0.05, rootMargin: '0px 0px -30px 0px' });
+    }, { threshold: 0, rootMargin: '0px 0px -30px 0px' });
+
+    function isInViewport(el) {
+      var rect = el.getBoundingClientRect();
+      var vh = window.innerHeight || document.documentElement.clientHeight || 0;
+      return rect.top < vh - 30 && rect.bottom > 0;
+    }
+
+    function revealVisibleNow() {
+      Array.prototype.forEach.call(els, function (el) {
+        if (!el.classList.contains('is-visible') && isInViewport(el)) reveal(el);
+      });
+    }
+
+    var checkScheduled = false;
+    function scheduleCheck() {
+      if (checkScheduled) return;
+      checkScheduled = true;
+      var run = function () {
+        checkScheduled = false;
+        revealVisibleNow();
+      };
+      if (window.requestAnimationFrame) {
+        window.requestAnimationFrame(run);
+      } else {
+        setTimeout(run, 16);
+      }
+    }
+
     Array.prototype.forEach.call(els, function (el) {
       el.classList.add('js-reveal');
       observer.observe(el);
     });
+
+    // Respaldo defensivo: si el observer no dispara o el layout cambia, revelar
+    // únicamente lo que ya está en el viewport. Lo que está fuera sigue oculto
+    // hasta scrollear (la animación se mantiene).
+    scheduleCheck();
+    setTimeout(revealVisibleNow, 200);
+    window.addEventListener('scroll', scheduleCheck, { passive: true });
+    window.addEventListener('resize', scheduleCheck);
+    window.addEventListener('orientationchange', scheduleCheck);
+    window.addEventListener('load', scheduleCheck);
   }
 
   /* ---------- Carga e inicialización ---------- */
