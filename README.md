@@ -42,10 +42,8 @@ Cada subcarpeta de `results/` incluye su propio README con la matriz de confusi�
 
 ## Demo
 
-El repositorio incluye un dashboard estático en `docs/` generado por `src/build_dashboard.py`. Es una visualización de las predicciones pre-partido, no una simulación del torneo.
+El repositorio incluye un dashboard estático en `docs/` generado por `src/build_dashboard.py`.
 
-- **Regenerar**: `python src/build_dashboard.py`
-- **Verlo localmente**: `python -m http.server -d docs 8000` y abrir http://localhost:8000
 - **Publicado en GitHub Pages**: https://santimit1.github.io/prediccion-mundial-2026/
 
 ---
